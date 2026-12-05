@@ -31,3 +31,14 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - `data/non-us-founder-countries-2027.csv`: 36 international country guides for forming a US LLC from abroad.
 - `docs/index.html`: Interactive country and state cost explorer published on GitHub Pages.
 - `CITATION.cff`: Machine-readable academic citation metadata (CC BY 4.0).
+
+## Permanent Open-Access Archives & Interactive Calculators (CC BY 4.0)
+
+- **CERN Zenodo v2027.2 PDF & CSV Release (DOI):** https://doi.org/10.5281/zenodo.24851629
+- **Harvard Dataverse Research Deposit (DOI):** https://doi.org/10.7910/DVN/Q4HDG8
+- **Elsevier Mendeley Data (DOI):** https://doi.org/10.17632/bbvkjy3zdx.1
+- **Elsevier SSRN Working Paper:** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
+- **Internet Archive PDF Mirror:** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
+- **16-Language State Fee Explorer (GitHub Pages):** https://founden-bot.github.io/us-state-llc-fees/
+- **Japanese Hugging Face Space:** https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-jp-2027
+- **Spanish Hugging Face Space:** https://huggingface.co/spaces/llcformation/calculadora-llc-usa-2027-es
