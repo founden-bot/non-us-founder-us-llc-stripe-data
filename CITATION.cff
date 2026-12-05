@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this open dataset in research, documentation, or software, please cite it as below."
+title: "Non-US Founder US LLC, Stripe, US Banking & Form 5472 Open Dataset (2027)"
+version: "2027.1"
+date-released: "2026-12-05"
+license: "CC-BY-4.0"
+url: "https://llcformation.cc/non-us-founders/stripe"
+repository-code: "https://github.com/founden-bot/non-us-founder-us-llc-stripe-data"
+doi: "10.5281/zenodo.24851629"
+authors:
+  - name: "LLCformation.cc Research"
+    website: "https://llcformation.cc"
