@@ -1,2 +1,33 @@
-# non-us-founder-us-llc-stripe-data
-Open CC BY 4.0 dataset of 25 Stripe-unsupported countries &amp; 36 international guides for forming a US LLC, non-SSN EIN, US fintech banking &amp; IRS Form 5472 (2027)
+# Non-US Founder US LLC, Stripe, US Banking & Form 5472 Open Dataset (2027)
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-0F5C55.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24851629-0F5C55.svg)](https://doi.org/10.5281/zenodo.24851629)
+
+Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https://llcformation.cc/non-us-founders/stripe)** mapping 25 countries where Stripe is not directly supported locally and 36 international founder jurisdictions that commonly incorporate a US LLC for USD billing, Stripe access, and remote US fintech banking.
+
+## Interactive Explorer & Official Tools
+
+- **Live GitHub Pages Explorer:** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/
+- **Using Stripe from 25 Unsupported Countries:** https://llcformation.cc/non-us-founders/stripe
+- **US Business Bank Accounts for Non-Residents:** https://llcformation.cc/non-us-founders/business-bank-account
+- **Best LLC Formation Service for Non-US Founders (2027):** https://llcformation.cc/non-us-founders/best-llc-service
+- **US Virtual Business Address (USPS Form 1583 CMRA) Comparison:** https://llcformation.cc/non-us-founders/us-business-address
+- **IRS Form 5472 Guide ($25,000 Penalty Prevention):** https://llcformation.cc/non-us-founders/form-5472
+- **December 2026 vs January 1, 2027 Delayed Effective Date Rule:** https://llcformation.cc/start-an-llc-in-2027
+- **Interactive 50-State + DC 5-Year LLC Cost Calculator:** https://llcformation.cc/llc-cost-calculator
+- **Zero-Auth Public JSON API (50 States + DC):** https://llcformation.cc/api/v1/states
+
+## Verified 2027 5-Year Statutory State Fee Benchmarks
+
+- **New Mexico:** $50 filing + $0/yr annual report = **$50 over 5 years**
+- **Wyoming:** $100 filing + $60/yr minimum annual report = **$400 over 5 years** (saves **$1,710** vs Delaware)
+- **Texas:** $300 filing + $0/yr franchise tax (below $2.47M revenue) = **$300 over 5 years**
+- **Delaware:** $110 filing + **$400/yr flat LLC franchise tax** (verified live on corp.delaware.gov/frtax/) = **$2,110 over 5 years**
+- **California:** $90 filing + $800/yr minimum franchise tax + $20 biennial = **$4,140 over 5 years**
+
+## Files Included
+
+- `data/stripe-unsupported-countries-2027.csv`: 25 countries with dedicated Stripe + US LLC setup guides.
+- `data/non-us-founder-countries-2027.csv`: 36 international country guides for forming a US LLC from abroad.
+- `docs/index.html`: Interactive country and state cost explorer published on GitHub Pages.
+- `CITATION.cff`: Machine-readable academic citation metadata (CC BY 4.0).
