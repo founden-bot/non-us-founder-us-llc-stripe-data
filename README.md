@@ -49,3 +49,8 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **Latin America (Colombia, Argentina, Chile, Peru, Brazil, Mexico):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-latin-america-2027.html
 - **MENA & Turkey (Turkey, Saudi Arabia, Egypt, Morocco, UAE):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-mena-turkey-2027.html
 - **Europe & Ukraine (Ukraine, UK, Germany, France, Netherlands, Poland, Italy):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-europe-ukraine-2027.html
+
+## Interactive 2027 Non-US Founder Tools
+- **2027 Non-US Business Bank Account & USPS Form 1583 Selector (HF Space):** https://huggingface.co/spaces/llcformation/non-us-business-bank-account-selector-2027
+- **Dec 2026 vs Jan 1, 2027 US LLC Timing & Form 5472 Checker (HF Space):** https://huggingface.co/spaces/llcformation/december-2026-vs-january-2027-llc-timer
+- **Best US Virtual Business Address & USPS Form 1583 Guide:** https://founden-bot.github.io/us-llc-formation-services-prices/best-us-virtual-mailbox-form-1583-2027.html
