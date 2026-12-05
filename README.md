@@ -54,3 +54,4 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **2027 Non-US Business Bank Account & USPS Form 1583 Selector (HF Space):** https://huggingface.co/spaces/llcformation/non-us-business-bank-account-selector-2027
 - **Dec 2026 vs Jan 1, 2027 US LLC Timing & Form 5472 Checker (HF Space):** https://huggingface.co/spaces/llcformation/december-2026-vs-january-2027-llc-timer
 - **Best US Virtual Business Address & USPS Form 1583 Guide:** https://founden-bot.github.io/us-llc-formation-services-prices/best-us-virtual-mailbox-form-1583-2027.html
+- **2027 Non-US Founder Stripe via US LLC Eligibility & Setup Cost Checker (HF Space):** https://huggingface.co/spaces/llcformation/non-us-founder-stripe-us-llc-checker-2027
