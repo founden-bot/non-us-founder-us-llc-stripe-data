@@ -42,3 +42,10 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **16-Language State Fee Explorer (GitHub Pages):** https://founden-bot.github.io/us-state-llc-fees/
 - **Japanese Hugging Face Space:** https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-jp-2027
 - **Spanish Hugging Face Space:** https://huggingface.co/spaces/llcformation/calculadora-llc-usa-2027-es
+
+## Regional 2027 Stripe-Unsupported & Non-US LLC Benchmark Hubs (GitHub Pages, CC BY 4.0)
+
+- **Asia-Pacific (South Korea, Japan, Vietnam, Taiwan, China, PH, ID):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-asia-pacific-2027.html
+- **Latin America (Colombia, Argentina, Chile, Peru, Brazil, Mexico):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-latin-america-2027.html
+- **MENA & Turkey (Turkey, Saudi Arabia, Egypt, Morocco, UAE):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-mena-turkey-2027.html
+- **Europe & Ukraine (Ukraine, UK, Germany, France, Netherlands, Poland, Italy):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/stripe-us-llc-europe-ukraine-2027.html
