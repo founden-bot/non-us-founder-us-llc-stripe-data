@@ -62,3 +62,12 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **Direct PDF:** [LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
 - **HTML Reference:** [2027 Non-US Founder Playbook](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-playbook-2027.html)
 - **Key Live Guides:** [US LLC Without SSN](https://llcformation.cc/non-us-founders/llc-without-ssn) | [US Virtual Mailboxes (Form 1583)](https://llcformation.cc/non-us-founders/us-business-address) | [Step 2 Post-LLC Stack](https://llcformation.cc/post-llc-stack) | [CorpNet Bill](https://llcformation.cc/services/corpnet) | [S-Corp Calculator](https://llcformation.cc/s-corp-tax-calculator)
+
+## Remote MCP Server & Open API (Zero Auth)
+
+AI assistants (Claude, Cursor, Windsurf, ChatGPT) can query this dataset live via Streamable HTTP:
+
+- **MCP Endpoint:** `https://llcformation.cc/api/mcp` (`cc.llcformation/us-llc-fees`, zero auth, 5 read-only tools: `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`, `compare_two_states`, `get_formation_deals`)
+- **MCP Server Card:** `https://llcformation.cc/.well-known/mcp/server-card.json`
+- **OpenAPI 3.1 Spec:** `https://llcformation.cc/api/v1/openapi.json`
+- **Sister 2027 Audits:** [50-State Fee Dataset](https://github.com/founden-bot/us-llc-fees-2027) | [18-Provider Hidden-Fee & Renewal Audit](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html)
