@@ -56,3 +56,9 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **Best US Virtual Business Address & USPS Form 1583 Guide:** https://founden-bot.github.io/us-llc-formation-services-prices/best-us-virtual-mailbox-form-1583-2027.html
 - **2027 Non-US Founder Stripe via US LLC Eligibility & Setup Cost Checker (HF Space):** https://huggingface.co/spaces/llcformation/non-us-founder-stripe-us-llc-checker-2027
 - **31 Non-US Founder US LLC Questions Answered + 19 Language Hubs (2027):** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-questions-2027.html
+
+## 2027 Non-US Founder US LLC, Stripe, EIN & Virtual Address Playbook (PDF)
+
+- **Direct PDF:** [LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
+- **HTML Reference:** [2027 Non-US Founder Playbook](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-playbook-2027.html)
+- **Key Live Guides:** [US LLC Without SSN](https://llcformation.cc/non-us-founders/llc-without-ssn) | [US Virtual Mailboxes (Form 1583)](https://llcformation.cc/non-us-founders/us-business-address) | [Step 2 Post-LLC Stack](https://llcformation.cc/post-llc-stack) | [CorpNet Bill](https://llcformation.cc/services/corpnet) | [S-Corp Calculator](https://llcformation.cc/s-corp-tax-calculator)
