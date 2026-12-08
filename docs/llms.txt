@@ -48,3 +48,6 @@
 - US Virtual Mailbox & Form 1583 Comparator (HF Space): https://huggingface.co/spaces/llcformation/us-virtual-mailbox-form-1583-comparator-2027
 - Wyoming vs Delaware vs New Mexico 5-Year Calculator (HF Space): https://huggingface.co/spaces/llcformation/wyoming-vs-delaware-vs-new-mexico-llc-2027
 - Non-US Founder Stripe 25-Country Checker (HF Space): https://huggingface.co/spaces/llcformation/non-us-founder-stripe-us-llc-checker-2027
+- 31 Non-US Founder US LLC Questions Answered + 19 Language Hubs (2027): https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-questions-2027.html
+- Non-US Founders 31-Question Hub on LLCformation.cc: https://llcformation.cc/non-us-founders/llc-without-ssn
+- December 2026 vs January 2027 LLC Timing Guide: https://llcformation.cc/non-us-founders/llc-december-or-january
