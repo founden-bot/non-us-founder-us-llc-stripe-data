@@ -1,5 +1,15 @@
 # Non-US Founder US LLC, Stripe, US Banking & Form 5472 Open Dataset (2027)
 
+## December 17, 2026 Verified Update: South Korea Stripe + Form 5472 Specialists (2027)
+
+- **South Korea & Stripe-Unsupported Country US LLC Launch (2027):** Verified 5-year Wyoming LLC ($400 state fees; $845 DIY with $89/yr RA; $904.20 with Zenind) and New Mexico LLC ($50 state fees, $0 annual report) benchmarks, $0 IRS EIN without SSN (call +1-267-941-1099 or fax Form SS-4 to 304-707-9471), and USPS Form 1583 CMRA street address requirements for US Stripe & bank KYC: [US LLC & Stripe from South Korea (2027)](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [All 25 Stripe-Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [한국어 US LLC 가이드](https://llcformation.cc/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **2027 Form 5472 + Pro Forma Form 1120 Specialists (Foreign-Owned Single-Member LLCs, Due April 15; $25,000 Penalty):**
+  - **5472Direct:** $149 self-send / $199 IRS-faxed (verified 10% reader discount code `LLCFORMATION10`)
+  - **US LLC Filings:** $299 standard / $399 24h expedited (EN, RU, ES, KA)
+  - **Form5472.online:** $399 base SMLLC / $448 IRS-faxed (US-licensed CPA signed)
+  - Full IRS rules & filing options: [Form 5472 Guide](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [December vs. January 1, 2027 Delayed Effective Date Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-0F5C55.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24851629-0F5C55.svg)](https://doi.org/10.5281/zenodo.24851629)
 
