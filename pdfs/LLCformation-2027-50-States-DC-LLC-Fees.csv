@@ -1,15 +1,15 @@
 state_code,state_name,llc_filing_usd,annual_or_periodic_report_usd,report_every_years,annual_franchise_or_min_tax_usd,year_1_statutory_usd,yearly_statutory_usd,five_year_statutory_usd
-AL,Alabama,200,0,1,0,200,0,200
+AL,Alabama,225,0,1,0,225,0,225
 AK,Alaska,250,100,2,,300,50,500
 AZ,Arizona,50,0,1,,50,0,50
 AR,Arkansas,45,0,1,150,195,150,795
-CA,California,70,20,2,800,900,810,4140
+CA,California,90,20,2,800,900,810,4140
 CO,Colorado,50,25,1,,75,25,175
 CT,Connecticut,120,80,1,,200,80,520
 DE,Delaware,110,0,1,400,510,400,2110
 DC,District of Columbia,99,300,2,250,249,150,849
 FL,Florida,125,138.75,1,,263.75,138.75,818.75
-GA,Georgia,100,50,1,,150,50,350
+GA,Georgia,110,60,1,,170,60,410
 HI,Hawaii,50,12.5,1,,62.5,12.5,112.5
 ID,Idaho,100,0,1,,100,0,100
 IL,Illinois,150,75,1,,225,75,525
@@ -26,12 +26,12 @@ MN,Minnesota,155,0,1,,155,0,155
 MS,Mississippi,50,0,1,,50,0,50
 MO,Missouri,50,0,1,,50,0,50
 MT,Montana,35,35,1,,70,35,210
-NE,Nebraska,100,30,2,,115,15,175
-NV,Nevada,75,150,1,200,575,350,1975
+NE,Nebraska,125,30,2,,140,15,
+NV,Nevada,225,150,1,200,575,350,1975
 NH,New Hampshire,100,100,1,,200,100,600
 NJ,New Jersey,100,75,1,,175,75,475
 NM,New Mexico,50,0,1,,50,0,50
-NY,New York,200,9,2,,,4.5,
+NY,New York,250,9,2,,254.5,4.5,
 NC,North Carolina,125,200,1,,325,200,1125
 ND,North Dakota,135,50,1,,185,50,385
 OH,Ohio,99,0,1,,99,0,99
