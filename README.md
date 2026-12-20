@@ -3,7 +3,7 @@
 ## December 17, 2026 Verified Update: South Korea Stripe + Form 5472 Specialists (2027)
 
 - **South Korea & Stripe-Unsupported Country US LLC Launch (2027):** Verified 5-year Wyoming LLC ($400 state fees; $845 DIY with $89/yr RA; $904.20 with Zenind) and New Mexico LLC ($50 state fees, $0 annual report) benchmarks, $0 IRS EIN without SSN (call +1-267-941-1099 or fax Form SS-4 to 304-707-9471), and USPS Form 1583 CMRA street address requirements for US Stripe & bank KYC: [US LLC & Stripe from South Korea (2027)](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [All 25 Stripe-Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [한국어 US LLC 가이드](https://llcformation.cc/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
-- **2027 Form 5472 + Pro Forma Form 1120 Specialists (Foreign-Owned Single-Member LLCs, Due April 15; $25,000 Penalty):**
+- **2027 Form 5472 + Pro Forma Form 1120 Specialists (Foreign-Owned Single-Member LLCs, 2026 calendar year due April 15, 2027):**
   - **5472Direct:** $149 self-send / $199 IRS-faxed (verified 10% reader discount code `LLCFORMATION10`)
   - **US LLC Filings:** $299 standard / $399 24h expedited (EN, RU, ES, KA)
   - **Form5472.online:** $399 base SMLLC / $448 IRS-faxed (US-licensed CPA signed)
@@ -33,7 +33,7 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **Wyoming:** $100 filing + $60/yr minimum annual report = **$400 over 5 years** (saves **$1,710** vs Delaware)
 - **Texas:** $300 filing + $0/yr franchise tax (below $2.47M revenue) = **$300 over 5 years**
 - **Delaware:** $110 filing + **$400/yr flat LLC franchise tax** (verified live on corp.delaware.gov/frtax/) = **$2,110 over 5 years**
-- **California:** $90 filing + $800/yr minimum franchise tax + $20 biennial = **$4,140 over 5 years**
+- **California:** $70 filing, $20 initial statement and annualized reports and taxes of $810 per year = **$4,140 over 5 years** under the standard annual estimate.
 
 ## Files Included
 
@@ -84,7 +84,7 @@ AI assistants (Claude, Cursor, Windsurf, ChatGPT) can query this dataset live vi
 
 ## January 1, 2027 Delayed Effective Date & Regional Non-US Founder Corridors (Updated Dec 11, 2026)
 
-Filing a US LLC in mid-December without a **January 1, 2027 delayed effective date** can trigger a full 2026 stub-year franchise tax ($300-$800 in states like Delaware and California) plus an extra IRS Form 5472 filing cycle ($25,000 penalty for late/missed filing) for foreign-owned single-member LLCs.
+A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. A foreign-owned, single-member US LLC treated as a disregarded entity generally files Form 5472 with a pro forma Form 1120 for each year with a reportable transaction. Formation payments, owner contributions and distributions can count even with no sales. [See filing dates and save reminders](https://llcformation.cc/non-us-founders/form-5472?taxYear=2027&utm_source=github&utm_medium=guide&utm_campaign=filing-calendar-2027#deadline).
 
 - **December vs January 1, 2027 Timing & 50-State Delayed Effective Date Table:** [https://llcformation.cc/start-an-llc-in-2027](https://llcformation.cc/start-an-llc-in-2027)
 - **Regional Jan 1, 2027 Launch Stacks:** [All Corridors](https://llcformation.cc/jan-1-2027-llc-stack) | [EU Founders](https://llcformation.cc/jan-1-2027-llc-stack/eu-founders) | [UK Founders](https://llcformation.cc/jan-1-2027-llc-stack/uk-founders) | [LatAm Founders](https://llcformation.cc/jan-1-2027-llc-stack/latam-founders) | [Canada Founders](https://llcformation.cc/jan-1-2027-llc-stack/canada-founders) | [Australia Founders](https://llcformation.cc/jan-1-2027-llc-stack/australia-founders)
