@@ -23,6 +23,7 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **Best LLC Formation Service for Non-US Founders (2027):** https://llcformation.cc/non-us-founders/best-llc-service
 - **US Virtual Business Address (USPS Form 1583 CMRA) Comparison:** https://llcformation.cc/non-us-founders/us-business-address
 - **IRS Form 5472 Guide ($25,000 Penalty Prevention):** https://llcformation.cc/non-us-founders/form-5472
+- **Free Form 5472 tool (no account, answers stay in your browser):** [English](https://llcformation.cc/form-5472-generator?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool) · [Spanish](https://llcformation.cc/es/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool) · [Portuguese](https://llcformation.cc/pt/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool). For tax year 2026 it fills in Form 5472 now; the Form 1120 page is added once the IRS publishes it in January 2027.
 - **December 2026 vs January 1, 2027 Delayed Effective Date Rule:** https://llcformation.cc/start-an-llc-in-2027
 - **Interactive 50-State + DC 5-Year LLC Cost Calculator:** https://llcformation.cc/llc-cost-calculator
 - **Zero-Auth Public JSON API (50 States + DC):** https://llcformation.cc/api/v1/states
