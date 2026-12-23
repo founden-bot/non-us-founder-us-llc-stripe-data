@@ -11,7 +11,7 @@
 
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-0F5C55.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24851629-0F5C55.svg)](https://doi.org/10.5281/zenodo.24851629)
+[![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24844655-0F5C55.svg)](https://doi.org/10.5281/zenodo.24844655)
 
 Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https://llcformation.cc/non-us-founders/stripe)** mapping 25 countries where Stripe is not directly supported locally and 36 international founder jurisdictions that commonly incorporate a US LLC for USD billing, Stripe access, and remote US fintech banking.
 
@@ -45,9 +45,8 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 
 ## Permanent Open-Access Archives & Interactive Calculators (CC BY 4.0)
 
-- **CERN Zenodo v2027.2 PDF & CSV Release (DOI):** https://doi.org/10.5281/zenodo.24851629
-- **Harvard Dataverse Research Deposit (DOI):** https://doi.org/10.7910/DVN/Q4HDG8
-- **Elsevier Mendeley Data (DOI):** https://doi.org/10.17632/bbvkjy3zdx.1
+- **CERN Zenodo PDF & CSV Release (DOI):** https://doi.org/10.5281/zenodo.24844655
+- **Elsevier Mendeley Data (DOI):** https://doi.org/10.17632/bbvkjy3zdx
 - **Elsevier SSRN Working Paper:** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
 - **Internet Archive PDF Mirror:** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
 - **16-Language State Fee Explorer (GitHub Pages):** https://founden-bot.github.io/us-state-llc-fees/
