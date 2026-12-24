@@ -107,3 +107,7 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - **Français (Créer une LLC aux États-Unis 2027):** https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/blob/main/pdfs/LLCformation-Guide-2027-Creer-LLC-Etats-Unis-FR.pdf | Live guide: https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **All 62 State-vs-State 5-Year Statutory Cost Rankings:** https://llcformation.cc/compare?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **Post-LLC Bookkeeping, Form 5472 & Banking Stack:** https://llcformation.cc/post-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+
+## For US bookkeepers, CPAs and tax preparers
+
+Advising a US or foreign-owned LLC client on formation, Form SS-4, Form W-8BEN, Form 5472, Form 2553, or state LLC tax returns? See our 51-state preparer guide and free English/Spanish client handout generator at [LLCformation.cc/set-up-an-llc-for-a-client](https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-crosslink) ([1-page 51-state chart PDF](https://llcformation.cc/downloads/Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf), [companion CSV repository](https://github.com/founden-bot/llc-for-a-client-state-rules-2027)).
