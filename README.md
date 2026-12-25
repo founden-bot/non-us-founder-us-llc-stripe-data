@@ -2,7 +2,7 @@
 
 ## December 17, 2026 Verified Update: South Korea Stripe + Form 5472 Specialists (2027)
 
-- **South Korea & Stripe-Unsupported Country US LLC Launch (2027):** Verified 5-year Wyoming LLC ($400 state fees; $845 DIY with $89/yr RA; $904.20 with Zenind) and New Mexico LLC ($50 state fees, $0 annual report) benchmarks, $0 IRS EIN without SSN (fax Form SS-4 to 304-707-9471), and [which address each US business account accepts](https://llcformation.cc/mailboxes/best-street-address-us-bank-kyc?utm_source=github&utm_medium=referral&utm_campaign=account-address): [US LLC & Stripe from South Korea (2027)](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [All 25 Stripe-Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [한국어 US LLC 가이드](https://llcformation.cc/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **South Korea & Stripe-Unsupported Country US LLC Launch (2027):** Verified 5-year Wyoming LLC ($400 state fees; $845 DIY with $89/yr RA; $1,053.20 with Zenind, EIN without an SSN included) and New Mexico LLC ($50 state fees, $0 annual report) benchmarks, $0 IRS EIN without SSN (fax Form SS-4 to 304-707-9471), and [which address each US business account accepts](https://llcformation.cc/mailboxes/best-street-address-us-bank-kyc?utm_source=github&utm_medium=referral&utm_campaign=account-address): [US LLC & Stripe from South Korea (2027)](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [All 25 Stripe-Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [한국어 US LLC 가이드](https://llcformation.cc/ko/miguk-llc-seollip-biyong?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
 - **2027 Form 5472 + Pro Forma Form 1120 Specialists (Foreign-Owned Single-Member LLCs, 2026 calendar year due April 15, 2027):**
   - **5472Direct:** $149 self-send / $199 IRS-faxed (verified 10% reader discount code `LLCFORMATION10`)
   - **US LLC Filings:** $299 standard / $399 24h expedited (EN, RU, ES, KA)
@@ -70,7 +70,7 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 
 ## 2027 Non-US Founder US LLC, Stripe, EIN & Virtual Address Playbook (PDF)
 
-- **Direct PDF:** [LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
+- **Direct PDF:** [LLCformation-2027-Non-US-LLC-Formation-Services-5-Year-Audit.pdf](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-LLC-Formation-Services-5-Year-Audit.pdf)
 - **HTML Reference:** [2027 Non-US Founder Playbook](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-playbook-2027.html)
 - **Key Live Guides:** [US LLC Without SSN](https://llcformation.cc/non-us-founders/llc-without-ssn) | [US Virtual Mailboxes (Form 1583)](https://llcformation.cc/non-us-founders/us-business-address) | [Step 2 Post-LLC Stack](https://llcformation.cc/post-llc-stack) | [CorpNet Bill](https://llcformation.cc/services/corpnet) | [S-Corp Calculator](https://llcformation.cc/s-corp-tax-calculator)
 
@@ -81,7 +81,7 @@ AI assistants (Claude, Cursor, Windsurf, ChatGPT) can query this dataset live vi
 - **MCP Endpoint:** `https://llcformation.cc/api/mcp` (`cc.llcformation/us-llc-fees`, zero auth, 5 read-only tools: `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`, `compare_two_states`, `get_formation_deals`)
 - **MCP Server Card:** `https://llcformation.cc/.well-known/mcp/server-card.json`
 - **OpenAPI 3.1 Spec:** `https://llcformation.cc/api/v1/openapi.json`
-- **Sister 2027 Audits:** [50-State Fee Dataset](https://github.com/founden-bot/us-llc-fees-2027) | [18-Provider Hidden-Fee & Renewal Audit](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html)
+- **Sister 2027 Audits:** [50-State Fee Dataset](https://github.com/founden-bot/us-llc-fees-2027) | [Hidden-Fee & Renewal Audit](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html)
 
 ## January 1, 2027 Delayed Effective Date & Regional Non-US Founder Corridors (Updated Dec 11, 2026)
 
