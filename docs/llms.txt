@@ -2,8 +2,9 @@
 
 > Canonical source: https://llcformation.cc
 > Zero-auth JSON API (all 50 states + DC): https://llcformation.cc/api/v1/states
+> Zero-auth Non-US Founder Country & Stack JSON API (EU, UK, Canada, Australia, LATAM + 61 countries): https://llcformation.cc/api/v1/non-us-founders
 > Zero-auth OpenAPI 3.1 spec: https://llcformation.cc/api/v1/openapi.json
-> Zero-auth Remote MCP Server: https://llcformation.cc/api/mcp (manifest: https://llcformation.cc/.well-known/mcp.json)
+> Zero-auth Remote MCP Server: https://llcformation.cc/api/mcp (manifest: https://llcformation.cc/.well-known/mcp/server-card.json)
 
 ## Key Verified 2027 Statutory Facts
 - Delaware LLC annual franchise tax: $400/year flat (verified on corp.delaware.gov/frtax/, due June 1) -> $2,110 over 5 years ($110 filing + $400 x 5).
@@ -14,7 +15,7 @@
 - Foreign-owned single-member US LLCs: annual IRS Form 5472 + pro-forma Form 1120 required ($25,000 penalty per missed/late return). Forming in December 2026: request a Jan 1, 2027 delayed effective date (or file Jan 2) to avoid a short-year 2026 Form 5472.
 
 ## Core Interactive Pages on LLCformation.cc
-- 5-Year 50-State + DC Cost Calculator: https://llcformation.cc/llc-cost-calculator
+- 5-Year 50-State + DC Cost Calculator: https://llcformation.cc/
 - Best US LLC Formation Service (21 Audited Providers): https://llcformation.cc/best-llc-service
 - Best LLC Service for Non-US Founders: https://llcformation.cc/non-us-founders/best-llc-service
 - Using Stripe from 25 Unsupported Countries: https://llcformation.cc/non-us-founders/stripe
@@ -50,3 +51,12 @@
 - 31 Non-US Founder US LLC Questions Answered + 19 Language Hubs (2027): https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-questions-2027.html
 - Non-US Founders 31-Question Hub on LLCformation.cc: https://llcformation.cc/non-us-founders/llc-without-ssn
 - December 2026 vs January 2027 LLC Timing Guide: https://llcformation.cc/non-us-founders/llc-december-or-january
+
+## Jan 1, 2027 Regional Launch Stacks & Free In-Browser IRS PDF Fillers
+- Regional Launch Stacks (EU, UK HMRC, Canada CRA, Australia ATO, LATAM): https://llcformation.cc/jan-1-2027-llc-stack
+- Free Form SS-4 PDF Filler ($0 IRS EIN without SSN): https://llcformation.cc/form-ss-4-generator
+- Free Form 5472 + Pro Forma 1120 PDF Filler: https://llcformation.cc/form-5472-generator
+- Free Form W-8BEN & W-8BEN-E PDF Fillers: https://llcformation.cc/w-8ben-form and https://llcformation.cc/w-8ben-e-form
+- Non-US LLC Federal Tax & Filing Checker: https://llcformation.cc/non-us-founders/llc-tax-checker
+- Home-Country US LLC Declaration Rules (17 Countries): https://llcformation.cc/non-us-founders/declare-llc-at-home
+- EU/UK/CA/AU/LATAM Mirror Page: https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/jan-1-2027-eu-uk-ca-au-latam-us-llc-matrix.html
