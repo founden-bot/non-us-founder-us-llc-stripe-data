@@ -419,16 +419,20 @@
       },
       "home_country_rules": [
         {
-          "title": "Every February you file an information return"
+          "title": "Every February you file an information return",
+          "summary": "In February you report last year's income from foreign companies in low-tax regimes."
         },
         {
-          "title": "That return covers a one-owner LLC too"
+          "title": "That return covers a one-owner LLC too",
+          "summary": "It is also owed by whoever does business through a foreign company that is \"fiscally transparent\": its home country counts the profit as the owners'. The US does that with most one-owner LLCs."
         },
         {
-          "title": "The LLC's profit is taxed as your own"
+          "title": "The LLC's profit is taxed as your own",
+          "summary": "Mexican law looks through a fiscally transparent foreign company. You pay Mexican tax on your share of what it earns."
         },
         {
-          "title": "An LLC run from Mexico is taxed like a company"
+          "title": "An LLC run from Mexico is taxed like a company",
+          "summary": "If the LLC counts as a tax resident of Mexico, which can happen when it is mainly managed there, Mexico stops looking through it."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/mexico",
@@ -461,16 +465,20 @@
       },
       "home_country_rules": [
         {
-          "title": "The central bank wants to hear from 1 million dollars"
+          "title": "The central bank wants to hear from 1 million dollars",
+          "summary": "The yearly declaration of assets abroad to the Banco Central is due only when they add up to 1,000,000 US dollars or more on 31 December."
         },
         {
-          "title": "The LLC's profit goes on your yearly return, taxed at 15%"
+          "title": "The LLC's profit goes on your yearly return, taxed at 15%",
+          "summary": "Profits and dividends of a foreign company you control are listed apart from other income in the yearly return (DAA). They are taxed at 15%, with nothing deducted first."
         },
         {
-          "title": "Brazil names US LLCs as a privileged tax regime"
+          "title": "Brazil names US LLCs as a privileged tax regime",
+          "summary": "The tax office's list has the US state LLC on it when its owners do not live in the US and it pays no US federal income tax."
         },
         {
-          "title": "That puts the LLC's profit in your return every year"
+          "title": "That puts the LLC's profit in your return every year",
+          "summary": "The yearly tax covers a foreign company you control that is in a privileged regime, or one that earns less than 60% of its income from its own business."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/brazil",
@@ -502,16 +510,20 @@
       },
       "home_country_rules": [
         {
-          "title": "What the LLC pays you goes on the SA106 pages"
+          "title": "What the LLC pays you goes on the SA106 pages",
+          "summary": "Money from the LLC is foreign income. It goes on extra pages called SA106, sent with the yearly Self Assessment tax return, the SA100."
         },
         {
-          "title": "Never filed a tax return? Tell HMRC by 5 October"
+          "title": "Never filed a tax return? Tell HMRC by 5 October",
+          "summary": "Someone who has to file for the last tax year and has never sent a return tells HMRC, the UK tax office, by 5 October, by registering for Self Assessment."
         },
         {
-          "title": "HMRC taxes what the LLC pays out, and gives no credit for US tax"
+          "title": "HMRC taxes what the LLC pays out, and gives no credit for US tax",
+          "summary": "HMRC treats an LLC much like a company, so you pay UK tax on what it pays out to you, at dividend rates. If the US has already taxed its profit in your hands, HMRC gives no credit for that."
         },
         {
-          "title": "An LLC run from the UK can count as a UK company"
+          "title": "An LLC run from the UK can count as a UK company",
+          "summary": "A company formed abroad is resident, for tax, where its central management and control really sit. If you take its main decisions from the UK, that can be the UK."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/united-kingdom",
@@ -543,16 +555,20 @@
       },
       "home_country_rules": [
         {
-          "title": "File Form T1134 within 10 months of your tax year end"
+          "title": "File Form T1134 within 10 months of your tax year end",
+          "summary": "Form T1134 reports a foreign company you own, which Canada calls a foreign affiliate. It is due within 10 months after your tax year ends. A person's tax year is the calendar year, so that is by 31 October."
         },
         {
-          "title": "A small, quiet company can be left off the detailed part"
+          "title": "A small, quiet company can be left off the detailed part",
+          "summary": "The T1134 has a detailed part, the supplement, for each company. It is not needed when the company cost you under CAD 100,000, took in under CAD 100,000 and owns no more than CAD 1 million."
         },
         {
-          "title": "Canada treats a US LLC as a corporation"
+          "title": "Canada treats a US LLC as a corporation",
+          "summary": "The US taxes an LLC's profit in its owner's hands, but Canada sees the LLC as a company of its own. The Canada Revenue Agency said so in 2008, in a bulletin it keeps in its archive."
         },
         {
-          "title": "Late filing costs CAD 25 a day, up to CAD 2,500"
+          "title": "Late filing costs CAD 25 a day, up to CAD 2,500",
+          "summary": "Missing an information return such as T1134 costs $25 a day for up to 100 days, at least $100 and at most $2,500. Larger penalties apply to deliberate or grossly careless failures."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/canada",
@@ -585,16 +601,20 @@
       },
       "home_country_rules": [
         {
-          "title": "Tell your tax office that you set the company up"
+          "title": "Tell your tax office that you set the company up",
+          "summary": "Residents report a business they set up abroad, a share in a foreign partnership, and 10% or more of a foreign company. Which of the three your LLC is depends on how Germany classes it."
         },
         {
-          "title": "The report goes in with your tax return"
+          "title": "The report goes in with your tax return",
+          "summary": "Send it with the income tax return for the year it happened, and at the latest 14 months after that year ends. For an LLC formed in 2027, that is the end of February 2029."
         },
         {
-          "title": "How the US taxes the LLC does not settle it in Germany"
+          "title": "How the US taxes the LLC does not settle it in Germany",
+          "summary": "Germany compares the LLC with its own companies and partnerships to decide which it is. That the US may tax the profit in the owner's hands plays no part, says its highest tax court."
         },
         {
-          "title": "A missed report can cost up to 25,000 euros"
+          "title": "A missed report can cost up to 25,000 euros",
+          "summary": "Leaving the report out, or sending it late or incomplete, on purpose or through gross carelessness, can be fined up to 25,000 euros."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/germany",
@@ -627,13 +647,16 @@
       },
       "home_country_rules": [
         {
-          "title": "Declare foreign accounts on form 3916 with your income tax return"
+          "title": "Declare foreign accounts on form 3916 with your income tax return",
+          "summary": "Declare every account outside France that you own or can operate, the LLC's account included, if it was open, used or closed in the year. The form is 3916, sent with the income tax return."
         },
         {
-          "title": "An LLC can count as a partnership under the US treaty"
+          "title": "An LLC can count as a partnership under the US treaty",
+          "summary": "France's treaty with the US treats an LLC's owner like a partner when the US really taxes the profit in the owner's hands. You have to be able to prove that US status to the French tax office."
         },
         {
-          "title": "1,500 euros for each account you do not declare"
+          "title": "1,500 euros for each account you do not declare",
+          "summary": "The fine is 1,500 euros per undeclared account. It is 10,000 euros if the account is in a country that has not signed a tax information exchange agreement with France."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/france",
@@ -666,16 +689,20 @@
       },
       "home_country_rules": [
         {
-          "title": "A one-owner US LLC belongs in the report on assets abroad"
+          "title": "A one-owner US LLC belongs in the report on assets abroad",
+          "summary": "Spain's tax office told a resident who alone owns a US LLC to report the share as a security held abroad. It took the LLC to be a company of its own."
         },
         {
-          "title": "The form for it is Modelo 720"
+          "title": "The form for it is Modelo 720",
+          "summary": "Shares and other securities held abroad go on Modelo 720. Virtual currencies have a form of their own, Modelo 721."
         },
         {
-          "title": "It is due only above 50,000 euros, by 31 March"
+          "title": "It is due only above 50,000 euros, by 31 March",
+          "summary": "Nothing is due while your foreign securities, insurance and annuities together stay at or below 50,000 euros. Above that, report all of them between 1 January and 31 March of the next year."
         },
         {
-          "title": "Spain can tax the LLC's profit as your own"
+          "title": "Spain can tax the LLC's profit as your own",
+          "summary": "Spain looks through a foreign company that pays no income tax of its own where it was formed, when its owners are taxed there on what it earns, paid out or not."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/spain",
@@ -709,16 +736,20 @@
       },
       "home_country_rules": [
         {
-          "title": "An LLC run from the UAE registers for corporate tax"
+          "title": "An LLC run from the UAE registers for corporate tax",
+          "summary": "A foreign company managed and controlled in the UAE applies to register for corporate tax within three months of the end of its financial year."
         },
         {
-          "title": "In business under your own name: AED 1 million is the line"
+          "title": "In business under your own name: AED 1 million is the line",
+          "summary": "A person whose own business in the UAE turns over more than AED 1 million in a calendar year registers for corporate tax by 31 March of the next year."
         },
         {
-          "title": "Managing the LLC from the UAE makes it resident there"
+          "title": "Managing the LLC from the UAE makes it resident there",
+          "summary": "A company formed abroad is resident for UAE corporate tax when it is effectively managed and controlled in the UAE."
         },
         {
-          "title": "Registering late costs AED 10,000"
+          "title": "Registering late costs AED 10,000",
+          "summary": "That is the penalty for a person who has to register for corporate tax and misses the deadline."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/united-arab-emirates",
@@ -750,22 +781,28 @@
       },
       "home_country_rules": [
         {
-          "title": "The money you send out counts toward USD 250,000 a year"
+          "title": "The money you send out counts toward USD 250,000 a year",
+          "summary": "India lets each resident send up to 250,000 US dollars abroad per financial year, April to March, for all purposes together. Money you put into your US LLC counts toward it."
         },
         {
-          "title": "File Form FC at your bank before the first payment"
+          "title": "File Form FC at your bank before the first payment",
+          "summary": "Owning a US LLC that is not listed on an exchange is an overseas direct investment. Your bank takes Form FC and gets the company a number (UIN) from the Reserve Bank first, and only then may it send the money."
         },
         {
-          "title": "Report on the company every year by 31 December"
+          "title": "Report on the company every year by 31 December",
+          "summary": "Someone who controls the foreign company sends an Annual Performance Report for it every year by 31 December. When the company's own year ends on 31 December, as most US LLCs' does, the report is due a year later."
         },
         {
-          "title": "Show the company and its bank account in Schedule FA"
+          "title": "Show the company and its bank account in Schedule FA",
+          "summary": "A resident lists every foreign company and account they own in Schedule FA of the Indian tax return. The two short return forms, ITR-1 and ITR-4, have no Schedule FA, so they cannot be used."
         },
         {
-          "title": "The LLC's income goes on your Indian return too"
+          "title": "The LLC's income goes on your Indian return too",
+          "summary": "Income from outside India is reported in Schedule FSI of the return, whatever tax it met abroad. Relief for tax already paid in the US is claimed in the same return."
         },
         {
-          "title": "Left it out of an earlier return? Declare it by 31 December 2026"
+          "title": "Left it out of an earlier return? Declare it by 31 December 2026",
+          "summary": "A one-time scheme takes foreign assets missing from earlier Indian returns. Where the money behind them was already taxed in India and they total 50 million rupees or less, the fee is a flat 100,000 rupees."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/india",
@@ -797,13 +834,16 @@
       },
       "home_country_rules": [
         {
-          "title": "Income from anywhere counts on an Australian return"
+          "title": "Income from anywhere counts on an Australian return",
+          "summary": "An Australian resident is taxed on income from all sources, in or out of Australia, earned directly or indirectly."
         },
         {
-          "title": "Australia can treat your LLC as a partnership"
+          "title": "Australia can treat your LLC as a partnership",
+          "summary": "When the US taxes the LLC's profit in its owners' hands, Australians control it and it is not an Australian resident itself, Australian law treats it as a partnership. Its profit then counts as the owners' own."
         },
         {
-          "title": "An LLC run from Australia can be an Australian resident"
+          "title": "An LLC run from Australia can be an Australian resident",
+          "summary": "A company formed abroad is an Australian resident when it does business in Australia and is either managed and controlled from there or controlled by Australian owners."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/australia",
@@ -836,10 +876,12 @@
       },
       "home_country_rules": [
         {
-          "title": "Income from abroad is generally not taxed"
+          "title": "Income from abroad is generally not taxed",
+          "summary": "For a person, overseas income received in Singapore is generally not taxable, even when it lands in a Singapore bank account. Overseas income that is not taxable does not have to be declared."
         },
         {
-          "title": "A business run from Singapore is taxed there"
+          "title": "A business run from Singapore is taxed there",
+          "summary": "Foreign income from a business you carry on in Singapore is taxed as it is earned, whether or not the money ever comes to Singapore."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/singapore",
@@ -872,13 +914,16 @@
       },
       "home_country_rules": [
         {
-          "title": "5% or more of a foreign company belongs in box 2"
+          "title": "5% or more of a foreign company belongs in box 2",
+          "summary": "With 5% or more of a Dutch or foreign company, alone or with your tax partner, you have a substantial interest. The dividends and any profit on selling it are taxed in box 2 of the income tax return."
         },
         {
-          "title": "A foreign company is taxed like its closest Dutch form"
+          "title": "A foreign company is taxed like its closest Dutch form",
+          "summary": "The Dutch tax office compares a foreign legal form with the Dutch ones and treats it the way it treats the one it most resembles."
         },
         {
-          "title": "A Delaware LLC is on the list as a Dutch company"
+          "title": "A Delaware LLC is on the list as a Dutch company",
+          "summary": "The official list of foreign legal forms, December 2024, puts a Delaware LLC beside the Dutch bv and nv, companies that pay their own tax. Wyoming is not on that list."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/netherlands",
@@ -912,16 +957,20 @@
       },
       "home_country_rules": [
         {
-          "title": "Your yearly tax return must list income from every source"
+          "title": "Your yearly tax return must list income from every source",
+          "summary": "Every taxable person files a return each year, without being asked. It must show the amount of income from every source for the previous year."
         },
         {
-          "title": "Income from abroad is taxed even if you never bring it home"
+          "title": "Income from abroad is taxed even if you never bring it home",
+          "summary": "Someone resident in Nigeria is taxed there on income and profit from anywhere, whether or not the money comes into Nigeria."
         },
         {
-          "title": "Dividends brought home through approved channels are exempt"
+          "title": "Dividends brought home through approved channels are exempt",
+          "summary": "A dividend, interest, rent or royalty from outside Nigeria is exempt from tax when you bring it into Nigeria through approved channels."
         },
         {
-          "title": "A missed or wrong return costs N100,000, then N50,000 a month"
+          "title": "A missed or wrong return costs N100,000, then N50,000 a month",
+          "summary": "Failing to file, or knowingly filing an incomplete or wrong return, costs N100,000 in the first month and N50,000 for each further month."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/nigeria",
@@ -983,13 +1032,16 @@
       },
       "home_country_rules": [
         {
-          "title": "You may send up to R2 million a year abroad"
+          "title": "You may send up to R2 million a year abroad",
+          "summary": "A resident aged 18 or older may use up to R2 million per calendar year for any legal purpose abroad, including investment. This limit applies from 8 April 2026."
         },
         {
-          "title": "Foreign income has its own part in the ITR12 return"
+          "title": "Foreign income has its own part in the ITR12 return",
+          "summary": "The yearly return for individuals, the ITR12, asks whether you had income from abroad and then opens a section for it. The amounts go in as rand, not dollars."
         },
         {
-          "title": "An LLC the US taxes through its owners is a partnership there"
+          "title": "An LLC the US taxes through its owners is a partnership there",
+          "summary": "South African law calls a foreign entity a partnership, not a company, when its home country taxes the members on its income and not the entity itself. The US does that with an LLC, unless it chose to be taxed as a corporation."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/south-africa",
@@ -1050,16 +1102,20 @@
       },
       "home_country_rules": [
         {
-          "title": "A share in an unlisted foreign company means a yearly return"
+          "title": "A share in an unlisted foreign company means a yearly return",
+          "summary": "An Israeli resident with a right in a foreign company files a yearly tax return, unless that company is listed on a stock exchange. What your husband or wife and children under 18 hold counts too."
         },
         {
-          "title": "Form 150 goes in with that return"
+          "title": "Form 150 goes in with that return",
+          "summary": "Form 150 tells the tax office which foreign company you hold. It is sent together with the yearly return."
         },
         {
-          "title": "An LLC run from Israel is taxed as an Israeli company"
+          "title": "An LLC run from Israel is taxed as an Israeli company",
+          "summary": "If the LLC's business is controlled and managed from Israel, it counts as an Israeli resident and is taxed there on its income from anywhere."
         },
         {
-          "title": "You can ask for credit for the US tax"
+          "title": "You can ask for credit for the US tax",
+          "summary": "The tax office's circular 5/2004 lets an owner report an LLC's income as their own, so that US tax on it is credited. It counts for that credit only."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/israel",
@@ -1121,13 +1177,16 @@
       },
       "home_country_rules": [
         {
-          "title": "Your share goes in Quadro RW of the tax return"
+          "title": "Your share goes in Quadro RW of the tax return",
+          "summary": "Living in Italy, you list a share in a company that is not resident there in Quadro RW, the part of the income tax return for assets abroad. It is always listed, income or not."
         },
         {
-          "title": "The online return is due by the end of October"
+          "title": "The online return is due by the end of October",
+          "summary": "The return for 2025 had until 2 November 2026, because 31 October was a Saturday. It is the return that carries Quadro RW."
         },
         {
-          "title": "An LLC run from Italy can be an Italian resident for tax"
+          "title": "An LLC run from Italy can be an Italian resident for tax",
+          "summary": "A company is resident in Italy when its legal seat, its effective management or its main day-to-day running is there for most of the year."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/italy",
@@ -1305,16 +1364,20 @@
       },
       "home_country_rules": [
         {
-          "title": "Side income of 5,000 euros or more means a Form 11"
+          "title": "Side income of 5,000 euros or more means a Form 11",
+          "summary": "Someone taxed through their pay files a Form 11 when their other income comes to 5,000 euros after costs, or 30,000 euros before them. These are the limits on the 2025 form."
         },
         {
-          "title": "Ireland may see a company where the US sees only you"
+          "title": "Ireland may see a company where the US sees only you",
+          "summary": "The US taxes a one-owner LLC as if its profit were yours. Ireland's tax office, Revenue, says it may treat the same LLC as a separate company, depending on the facts."
         },
         {
-          "title": "An LLC run from Ireland is an Irish resident for tax"
+          "title": "An LLC run from Ireland is an Irish resident for tax",
+          "summary": "If a company formed abroad is managed and controlled from Ireland, so that its main decisions are taken there, it is resident in Ireland for tax."
         },
         {
-          "title": "A late Form 11 adds 5% or 10% to the tax"
+          "title": "A late Form 11 adds 5% or 10% to the tax",
+          "summary": "The return for 2025 was due on 31 October 2026. Sent up to two months late, it adds 5% to the tax. Later than that, 10%."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/from/ireland",
@@ -1666,16 +1729,20 @@
       },
       "home_country_rules": [
         {
-          "title": "Your bank may not simply send money for your own LLC"
+          "title": "Your bank may not simply send money for your own LLC",
+          "summary": "Banks have a general permission to send an individual's money abroad for shares listed on a stock exchange, up to USD 25,000 a year. An LLC of your own is not listed, so it falls outside it."
         },
         {
-          "title": "The State Bank has to agree, and your bank asks for you"
+          "title": "The State Bank has to agree, and your bank asks for you",
+          "summary": "A request to go beyond those rules goes from your bank, with its recommendation, to the State Bank of Pakistan."
         },
         {
-          "title": "File a foreign assets statement from USD 10,000 of income"
+          "title": "File a foreign assets statement from USD 10,000 of income",
+          "summary": "A resident with foreign income of USD 10,000 or more, or foreign assets worth USD 100,000 or more, files a statement of them with the tax office."
         },
         {
-          "title": "The yearly tax return is due by 30 September"
+          "title": "The yearly tax return is due by 30 September",
+          "summary": "A person's income tax return is due by 30 September after the tax year it covers has ended."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/stripe/pakistan",
@@ -1709,13 +1776,16 @@
       },
       "home_country_rules": [
         {
-          "title": "Paying for a company abroad needs Bangladesh Bank's permission"
+          "title": "Paying for a company abroad needs Bangladesh Bank's permission",
+          "summary": "Someone living in Bangladesh may not pay for property outside the country unless Bangladesh Bank has allowed it, in general or for that case."
         },
         {
-          "title": "Anything you own abroad means a statement of assets"
+          "title": "Anything you own abroad means a statement of assets",
+          "summary": "Whoever owns an asset outside Bangladesh at any time in the income year files a statement of assets and liabilities, however small the asset is."
         },
         {
-          "title": "A hidden foreign asset can cost its full value"
+          "title": "A hidden foreign asset can cost its full value",
+          "summary": "If a foreign asset is missing from the return and you cannot explain where the money came from, the penalty is the asset's whole market value."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/stripe/bangladesh",
@@ -1778,16 +1848,20 @@
       },
       "home_country_rules": [
         {
-          "title": "You may send the money, through a bank"
+          "title": "You may send the money, through a bank",
+          "summary": "People living in Türkiye are free to send money through a bank to set up a company abroad or to join one."
         },
         {
-          "title": "Send a form to two ministries within three months"
+          "title": "Send a form to two ministries within three months",
+          "summary": "Within three months of the first transfer, fill in the capital export form on the Trade Ministry's site and send it to that ministry and to the Ministry of Treasury and Finance."
         },
         {
-          "title": "Update that form by the end of March every year"
+          "title": "Update that form by the end of March every year",
+          "summary": "In the first three months of each year, bring the form up to date with the year's transfers and send it to the Trade Ministry."
         },
         {
-          "title": "Declare a payout from abroad above 22,000 TL"
+          "title": "Declare a payout from abroad above 22,000 TL",
+          "summary": "Income from capital that had no Turkish tax taken off and no exemption, such as a payout from a foreign company, goes on the yearly return when it passes 22,000 TL in 2026."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/stripe/turkey",
@@ -1965,16 +2039,20 @@
       },
       "home_country_rules": [
         {
-          "title": "Register the payment with the State Bank first"
+          "title": "Register the payment with the State Bank first",
+          "summary": "Under 7 billion dong, and outside banking, insurance, securities, media and property, you need no investment certificate. You do register the foreign exchange transaction."
         },
         {
-          "title": "The money moves through one special account"
+          "title": "The money moves through one special account",
+          "summary": "You open an account for investing abroad at a licensed bank in Vietnam. Every transfer to the company and back goes through it."
         },
         {
-          "title": "Residents are taxed on income from inside and outside Vietnam"
+          "title": "Residents are taxed on income from inside and outside Vietnam",
+          "summary": "A tax resident of Vietnam owes personal income tax on taxable income from abroad too."
         },
         {
-          "title": "Income from capital is taxed at 5%"
+          "title": "Income from capital is taxed at 5%",
+          "summary": "For a resident, income from investing capital, such as a company's payout of profit, is taxed at 5%."
         }
       ],
       "guide_url": "https://llcformation.cc/non-us-founders/stripe/vietnam",
