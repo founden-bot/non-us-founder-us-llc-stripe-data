@@ -35,7 +35,7 @@ Structured CC BY 4.0 reference dataset maintained by **[LLCformation.cc](https:/
 - **Wyoming:** $100 filing + $60/yr minimum annual report = **$400 over 5 years** (saves **$1,710** vs Delaware)
 - **Texas:** $300 filing + $0/yr franchise tax (below $2.47M revenue) = **$300 over 5 years**
 - **Delaware:** $110 filing + **$400/yr flat LLC franchise tax** (verified live on corp.delaware.gov/frtax/) = **$2,110 over 5 years**
-- **California:** $70 filing, $20 initial statement and annualized reports and taxes of $810 per year = **$4,140 over 5 years** under the standard annual estimate.
+- **California:** $70 filing, $20 initial statement, then $410 in the first year (the annual tax is $400 for a first tax year that begins in 2027, 2028 or 2029) and $810 a year after it = **$3,740 over 5 years** for an LLC that starts in 2027.
 
 ## Files Included
 
@@ -85,7 +85,7 @@ AI assistants (Claude, Cursor, Windsurf, ChatGPT) can query this dataset live vi
 
 ## January 1, 2027 Delayed Effective Date & Regional Non-US Founder Corridors (Updated Dec 11, 2026)
 
-A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. A foreign-owned, single-member US LLC treated as a disregarded entity generally files Form 5472 with a pro forma Form 1120 for each year with a reportable transaction. Formation payments, owner contributions and distributions can count even with no sales. [See filing dates and save reminders](https://llcformation.cc/non-us-founders/form-5472?taxYear=2027&utm_source=github&utm_medium=guide&utm_campaign=filing-calendar-2027#deadline).
+A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax is $400 for an LLC's first tax year when that year begins in 2027, 2028 or 2029, and it has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. A foreign-owned, single-member US LLC treated as a disregarded entity generally files Form 5472 with a pro forma Form 1120 for each year with a reportable transaction. Formation payments, owner contributions and distributions can count even with no sales. [See filing dates and save reminders](https://llcformation.cc/non-us-founders/form-5472?taxYear=2027&utm_source=github&utm_medium=guide&utm_campaign=filing-calendar-2027#deadline).
 
 - **December vs January 1, 2027 Timing & 50-State Delayed Effective Date Table:** [https://llcformation.cc/start-an-llc-in-2027](https://llcformation.cc/start-an-llc-in-2027)
 - **Regional Jan 1, 2027 Launch Stacks:** [All Corridors](https://llcformation.cc/jan-1-2027-llc-stack) | [EU Founders](https://llcformation.cc/jan-1-2027-llc-stack/eu-founders) | [UK Founders](https://llcformation.cc/jan-1-2027-llc-stack/uk-founders) | [LatAm Founders](https://llcformation.cc/jan-1-2027-llc-stack/latam-founders) | [Canada Founders](https://llcformation.cc/jan-1-2027-llc-stack/canada-founders) | [Australia Founders](https://llcformation.cc/jan-1-2027-llc-stack/australia-founders)
