@@ -1,0 +1,2493 @@
+{
+  "source": "LLCformation.cc",
+  "license": "CC BY 4.0",
+  "verified_through": "2026-12-24",
+  "cheapest_verified_registered_agent_usd_per_year": 89,
+  "federal_rules": {
+    "ein_without_ssn_fee_usd": 0,
+    "ein_fax_outside_us": "304-707-9471",
+    "ein_rule": "If you don’t have a legal residence, principal place of business, or principal office or agency in any state or in the District of Columbia (this could occur if you are in a U.S. territory or an international location), fax your form to 855-215-1627 (if within the United States) or 304-707-9471 (if outside the United States).",
+    "form_5472_rule": "A US single-member LLC wholly owned by a foreign person and treated as disregarded for federal income tax generally files Form 5472 with a pro forma Form 1120 for a tax year in which it has a reportable transaction with a related party. If there are no reportable transactions in the tax year, the LLC does not have to file Form 5472.",
+    "form_5472_penalty_usd": 25000,
+    "fincen_boi_status": "U.S. companies are exempt from the Beneficial Ownership Information (BOI) reporting requirements and therefore, are no longer required to file BOI reports.",
+    "address_rule_for_business_accounts": "Your home abroad counts as the place the company works from at Relay, Mercury, Bluevine and Lili. A virtual mailbox is not accepted as the operating address at Relay, Mercury, Aspire and Wise Business; use a virtual mailbox for IRS post and debit cards (Relay, Bluevine and Lili post cards to US addresses only)."
+  },
+  "states_benchmark": [
+    {
+      "state": "Wyoming",
+      "code": "WY",
+      "entity": "llc",
+      "filing_fee_usd": 100,
+      "yearly_state_fee_usd": 60,
+      "year_one_state_usd": 160,
+      "five_year_state_usd": 400,
+      "diy_year_one_with_cheapest_agent_usd": 249,
+      "delayed_effective_date_max_days": 90,
+      "delayed_effective_no_limit": false,
+      "verified_on": "2026-11-30",
+      "url": "https://llcformation.cc/states/wyoming"
+    },
+    {
+      "state": "Delaware",
+      "code": "DE",
+      "entity": "llc",
+      "filing_fee_usd": 110,
+      "yearly_state_fee_usd": 400,
+      "year_one_state_usd": 510,
+      "five_year_state_usd": 2110,
+      "diy_year_one_with_cheapest_agent_usd": 599,
+      "delayed_effective_date_max_days": 180,
+      "delayed_effective_no_limit": false,
+      "verified_on": "2026-11-30",
+      "url": "https://llcformation.cc/states/delaware"
+    },
+    {
+      "state": "Delaware",
+      "code": "DE",
+      "entity": "corp",
+      "filing_fee_usd": 109,
+      "yearly_state_fee_usd": 225,
+      "year_one_state_usd": 334,
+      "five_year_state_usd": 1234,
+      "diy_year_one_with_cheapest_agent_usd": 423,
+      "delayed_effective_date_max_days": 180,
+      "delayed_effective_no_limit": false,
+      "verified_on": "2026-11-30",
+      "url": "https://llcformation.cc/states/delaware"
+    },
+    {
+      "state": "New Mexico",
+      "code": "NM",
+      "entity": "llc",
+      "filing_fee_usd": 50,
+      "yearly_state_fee_usd": 0,
+      "year_one_state_usd": 50,
+      "five_year_state_usd": 50,
+      "diy_year_one_with_cheapest_agent_usd": 139,
+      "delayed_effective_date_max_days": 365,
+      "delayed_effective_no_limit": true,
+      "verified_on": "2026-12-04",
+      "url": "https://llcformation.cc/states/new-mexico"
+    }
+  ],
+  "corridors": [
+    {
+      "slug": "eu-founders",
+      "region": "eu",
+      "label": "EU & EEA Founders",
+      "default_state": "wyoming",
+      "default_entity": "llc",
+      "tax_warning_title": "EU CFC rules, VAT reverse-charge, and W-8BEN vs W-8BEN-E",
+      "tax_warning_summary": "Most EU member states (including Germany, France, Spain, and the Netherlands) apply Controlled Foreign Company (CFC) and place-of-effective-management rules if you direct the US LLC from Europe. For B2B US clients, a foreign-owned single-member LLC generally supplies Form W-8BEN (for the individual foreign owner of a disregarded entity) or W-8BEN-E (if elected as a corporation), while EU B2B invoices follow cross-border reverse-charge VAT documentation. Confirm local tax classification with an EU cross-border accountant before moving profits.",
+      "jan1_timing_rule": "For a foreign-owned disregarded LLC with reportable related-party transactions, the regular Form 5472 and pro forma 1120 deadline is April 15, 2027 for calendar 2026 or April 18, 2028 for calendar 2027. A January 2027 start leaves no 2026 tax year.",
+      "url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders"
+    },
+    {
+      "slug": "uk-founders",
+      "region": "uk",
+      "label": "UK Founders",
+      "default_state": "delaware",
+      "default_entity": "llc",
+      "tax_warning_title": "UK HMRC hybrid-entity warning (US LLC vs Delaware C-Corp)",
+      "tax_warning_summary": "Unlike the IRS, HM Revenue & Customs (HMRC) ordinarily classifies a US LLC as an opaque company for UK tax purposes (despite the narrow Anson v HMRC Supreme Court ruling, HMRC maintains its default corporate classification in its International Manual). That mismatch can block unilateral foreign tax credit relief on US taxes paid by a UK resident individual. Many UK founders therefore either hold the US LLC under a UK Ltd parent or elect a Delaware C-Corp from Day 1. Have a UK-US dual-qualified accountant confirm your wrapper before electing entity type.",
+      "jan1_timing_rule": "Using a January 1, 2027 delayed effective date aligns your US corporate or LLC calendar year cleanly with January 1, avoids Delaware's $400 2026 LLC tax bill for a handful of December days, and eliminates an unnecessary 2026 IRS Form 5472 filing.",
+      "url": "https://llcformation.cc/jan-1-2027-llc-stack/uk-founders"
+    },
+    {
+      "slug": "latam-founders",
+      "region": "latam",
+      "label": "LATAM Founders",
+      "default_state": "wyoming",
+      "default_entity": "llc",
+      "tax_warning_title": "LATAM USD invoicing, Stripe eligibility, and Form 5472 compliance",
+      "tax_warning_summary": "A US LLC lets founders in countries where Stripe is unavailable or restricted (such as Argentina, Colombia, Chile, or Peru) onboard a US Stripe account using their US LLC Articles, IRS EIN (CP 575), US business account, and valid passport. Remember that every foreign-owned single-member LLC must file IRS Form 5472 + pro forma Form 1120 for any tax year with reportable owner transactions (including paying formation fees from a personal card), carrying a $25,000 penalty if missed.",
+      "jan1_timing_rule": "For a foreign-owned disregarded LLC with reportable related-party transactions, the regular Form 5472 and pro forma 1120 deadline is April 15, 2027 for calendar 2026 or April 18, 2028 for calendar 2027. A January 2027 start leaves no 2026 tax year.",
+      "url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders"
+    },
+    {
+      "slug": "canada-founders",
+      "region": "canada",
+      "label": "Canadian Founders",
+      "default_state": "delaware",
+      "default_entity": "corp",
+      "tax_warning_title": "Canada CRA hybrid-entity trap: why many Canadian residents pick a C-Corp or LP",
+      "tax_warning_summary": "Under Canadian tax law and the Canada-US Tax Treaty, the CRA classifies a US LLC as a corporation, denying treaty-reduced withholding rates on certain distributions and creating a foreign tax credit timing mismatch if the IRS taxes the Canadian owner personally as a pass-through. For that reason, cross-border CPAs frequently steer Canadian residents toward a Delaware C-Corp (or a US Limited Partnership / Canadian Corp parent) instead of a personally held single-member US LLC.",
+      "jan1_timing_rule": "Setting a January 1, 2027 delayed effective date gives your US entity a clean 12-month 2027 fiscal year and avoids filing a short 2026 US Form 1120 or Form 5472 return for only a few days in December.",
+      "url": "https://llcformation.cc/jan-1-2027-llc-stack/canada-founders"
+    },
+    {
+      "slug": "australia-founders",
+      "region": "australia",
+      "label": "Australian Founders",
+      "default_state": "wyoming",
+      "default_entity": "llc",
+      "tax_warning_title": "Australia ATO Division 830 foreign hybrid rules & July 1 tax year mismatch",
+      "tax_warning_summary": "Australia's tax year runs July 1 to June 30, while a US LLC typically uses a January 1 to December 31 calendar year. Under ATO Division 830, certain US LLCs qualify as foreign hybrid companies taxed like partnerships, while others default to corporate treatment depending on ownership and elections. Confirm Division 830 and Controlled Foreign Company (CFC) treatment with an Australian tax agent before choosing an LLC vs Delaware C-Corp.",
+      "jan1_timing_rule": "Requesting a January 1, 2027 delayed effective date prevents a short December 2026 US tax year that would otherwise force an April 15, 2027 IRS Form 5472 filing before your first full Australian financial year reconciliation.",
+      "url": "https://llcformation.cc/jan-1-2027-llc-stack/australia-founders"
+    }
+  ],
+  "formation_services_non_us": [
+    {
+      "slug": "nonresident-tax",
+      "name": "Nonresident Tax",
+      "plan": "Formation Essentials",
+      "wyoming_llc_year_one_usd": 369,
+      "wyoming_llc_yearly_usd": 259,
+      "wyoming_llc_five_year_usd": 1405,
+      "delaware_corp_year_one_usd": 644,
+      "delaware_corp_five_year_usd": 2740,
+      "ein_without_ssn": true,
+      "form_5472_filing": "$399",
+      "url": "https://llcformation.cc/services/nonresident-tax"
+    },
+    {
+      "slug": "inc-authority",
+      "name": "Inc Authority",
+      "plan": "Authority (free formation)",
+      "wyoming_llc_year_one_usd": 160,
+      "wyoming_llc_yearly_usd": 309,
+      "wyoming_llc_five_year_usd": 1396,
+      "delaware_corp_year_one_usd": 334,
+      "delaware_corp_five_year_usd": 2230,
+      "ein_without_ssn": false,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/inc-authority"
+    },
+    {
+      "slug": "namecheap",
+      "name": "Namecheap",
+      "plan": "Business Starter Kit",
+      "wyoming_llc_year_one_usd": 359,
+      "wyoming_llc_yearly_usd": 259,
+      "wyoming_llc_five_year_usd": 1395,
+      "delaware_corp_year_one_usd": null,
+      "delaware_corp_five_year_usd": null,
+      "ein_without_ssn": false,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/namecheap"
+    },
+    {
+      "slug": "tailor-brands",
+      "name": "Tailor Brands",
+      "plan": "Basic (Lite)",
+      "wyoming_llc_year_one_usd": 359,
+      "wyoming_llc_yearly_usd": 259,
+      "wyoming_llc_five_year_usd": 1395,
+      "delaware_corp_year_one_usd": null,
+      "delaware_corp_five_year_usd": null,
+      "ein_without_ssn": true,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/tailor-brands"
+    },
+    {
+      "slug": "mycompanyworks",
+      "name": "MyCompanyWorks",
+      "plan": "Form an LLC",
+      "wyoming_llc_year_one_usd": 338,
+      "wyoming_llc_yearly_usd": 159,
+      "wyoming_llc_five_year_usd": 974,
+      "delaware_corp_year_one_usd": 512,
+      "delaware_corp_five_year_usd": 1808,
+      "ein_without_ssn": true,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/mycompanyworks"
+    },
+    {
+      "slug": "doola",
+      "name": "doola",
+      "plan": "Starter",
+      "wyoming_llc_year_one_usd": 457,
+      "wyoming_llc_yearly_usd": 357,
+      "wyoming_llc_five_year_usd": 1885,
+      "delaware_corp_year_one_usd": 631,
+      "delaware_corp_five_year_usd": 2719,
+      "ein_without_ssn": true,
+      "form_5472_filing": "$1,500",
+      "url": "https://llcformation.cc/services/doola"
+    },
+    {
+      "slug": "incparadise",
+      "name": "IncParadise",
+      "plan": "LLC formation",
+      "wyoming_llc_year_one_usd": 338,
+      "wyoming_llc_yearly_usd": 149,
+      "wyoming_llc_five_year_usd": 934,
+      "delaware_corp_year_one_usd": 512,
+      "delaware_corp_five_year_usd": 1768,
+      "ein_without_ssn": false,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/incparadise"
+    },
+    {
+      "slug": "corpnet",
+      "name": "CorpNet",
+      "plan": "Deluxe",
+      "wyoming_llc_year_one_usd": 379,
+      "wyoming_llc_yearly_usd": 209,
+      "wyoming_llc_five_year_usd": 1215,
+      "delaware_corp_year_one_usd": 553,
+      "delaware_corp_five_year_usd": 2049,
+      "ein_without_ssn": false,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/corpnet"
+    },
+    {
+      "slug": "legalzoom",
+      "name": "LegalZoom",
+      "plan": "Basic",
+      "wyoming_llc_year_one_usd": 409,
+      "wyoming_llc_yearly_usd": 309,
+      "wyoming_llc_five_year_usd": 1645,
+      "delaware_corp_year_one_usd": 583,
+      "delaware_corp_five_year_usd": 2479,
+      "ein_without_ssn": true,
+      "form_5472_filing": null,
+      "url": "https://llcformation.cc/services/legalzoom"
+    },
+    {
+      "slug": "1-day-ein",
+      "name": "1 Day EIN",
+      "plan": "LLC formation with EIN",
+      "wyoming_llc_year_one_usd": 459,
+      "wyoming_llc_yearly_usd": 110,
+      "wyoming_llc_five_year_usd": 899,
+      "delaware_corp_year_one_usd": null,
+      "delaware_corp_five_year_usd": null,
+      "ein_without_ssn": true,
+      "form_5472_filing": "$200",
+      "url": "https://llcformation.cc/services/1-day-ein"
+    }
+  ],
+  "virtual_mailboxes_non_us": [
+    {
+      "slug": "us-global-mail",
+      "name": "US Global Mail",
+      "starting_monthly_usd": 25,
+      "public_record": "Trustpilot 4.0 from 1,393 reviews · BBB A+, 7 complaints in 3 years",
+      "form_1583": "Live video witness included",
+      "review_url": "https://llcformation.cc/is-us-global-mail-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "ipostal1",
+      "name": "iPostal1",
+      "starting_monthly_usd": 14.99,
+      "public_record": "Trustpilot 4.3 from 9,837 reviews · BBB A, 240 complaints in 3 years",
+      "form_1583": "Online notary, required",
+      "review_url": "https://llcformation.cc/is-ipostal1-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "anytime-mailbox",
+      "name": "Anytime Mailbox",
+      "starting_monthly_usd": 7.99,
+      "public_record": "Trustpilot 4.4 from 2,696 reviews · BBB B, 125 complaints in 3 years",
+      "form_1583": "Online notary partner",
+      "review_url": "https://llcformation.cc/is-anytime-mailbox-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "poboxzone",
+      "name": "PoBoxZone",
+      "starting_monthly_usd": 8.25,
+      "public_record": null,
+      "form_1583": "Online notary",
+      "review_url": "https://llcformation.cc/mailboxes/poboxzone/review",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "postscan-mail",
+      "name": "PostScan Mail",
+      "starting_monthly_usd": 10,
+      "public_record": "Trustpilot 4.5 from 2,119 reviews · BBB D-, 7 complaints in 3 years",
+      "form_1583": "Online notary ($20)",
+      "review_url": "https://llcformation.cc/is-postscan-mail-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "traveling-mailbox",
+      "name": "Traveling Mailbox",
+      "starting_monthly_usd": 15,
+      "public_record": "Trustpilot 1.3 from 81 reviews · BBB A+, 10 complaints in 3 years",
+      "form_1583": "Video call, no notary",
+      "review_url": "https://llcformation.cc/is-traveling-mailbox-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "virtualpostmail",
+      "name": "VirtualPostMail",
+      "starting_monthly_usd": 30,
+      "public_record": "Trustpilot 4.1 from 45 reviews · BBB gives no grade",
+      "form_1583": "USPS Form 1583 required",
+      "review_url": "https://llcformation.cc/is-virtualpostmail-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    },
+    {
+      "slug": "earth-class-mail",
+      "name": "LegalZoom Virtual Mail",
+      "starting_monthly_usd": 39,
+      "public_record": "Trustpilot 4.6 from 34,678 reviews of all it sells · BBB A+, 1 complaint in 3 years",
+      "form_1583": "Live video notary",
+      "review_url": "https://llcformation.cc/is-earth-class-mail-legit",
+      "hub_url": "https://llcformation.cc/non-us-founders/us-business-address"
+    }
+  ],
+  "form_5472_filers": [
+    {
+      "slug": "5472direct",
+      "name": "5472Direct",
+      "starting_usd": 149,
+      "irs_filed_usd": 199,
+      "covers": "Single-Member LLC (Form 5472 + pro forma Form 1120, reviewed and signed by a US tax professional, you send it)",
+      "reader_code": {
+        "code": "LLCFORMATION10",
+        "note": "10% off first filing"
+      },
+      "guide_url": "https://llcformation.cc/non-us-founders/form-5472"
+    },
+    {
+      "slug": "befiling",
+      "name": "Be Filing",
+      "starting_usd": 149,
+      "irs_filed_usd": 149,
+      "covers": "per year (Form 5472 + pro forma Form 1120 for an LLC with one owner abroad, faxed to the IRS for you)",
+      "reader_code": null,
+      "guide_url": "https://llcformation.cc/non-us-founders/form-5472"
+    },
+    {
+      "slug": "5472foryou",
+      "name": "5472forYOU",
+      "starting_usd": 199,
+      "irs_filed_usd": 199,
+      "covers": "per filing (Form 5472 + pro forma Form 1120, professional review, IRS online fax submission, no upfront payment)",
+      "reader_code": null,
+      "guide_url": "https://llcformation.cc/non-us-founders/form-5472"
+    },
+    {
+      "slug": "form5472-online",
+      "name": "Form5472.online",
+      "starting_usd": 399,
+      "irs_filed_usd": 448,
+      "covers": "Single-Member LLC (Form 5472 + pro forma Form 1120, CPA-prepared and signed)",
+      "reader_code": null,
+      "guide_url": "https://llcformation.cc/non-us-founders/form-5472"
+    },
+    {
+      "slug": "us-llc-filings",
+      "name": "US LLC Filings",
+      "starting_usd": 299,
+      "irs_filed_usd": 299,
+      "covers": "per LLC (Form 5472 + pro forma Form 1120, filed in 3 to 5 business days)",
+      "reader_code": null,
+      "guide_url": "https://llcformation.cc/non-us-founders/form-5472"
+    },
+    {
+      "slug": "taxhub",
+      "name": "Taxhub",
+      "starting_usd": 469,
+      "irs_filed_usd": null,
+      "covers": "Single-Member LLC (CPA-prepared pro forma Form 1120 + Form 5472, 1-year CPA consultation retainer, and state reporting if required)",
+      "reader_code": null,
+      "guide_url": "https://llcformation.cc/non-us-founders/form-5472"
+    }
+  ],
+  "countries_count": 61,
+  "countries": [
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "iso_code": "MX",
+      "region": "latam",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling on Amazon.com, billing US software or agency clients in USD, and holding a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Lili"
+        ],
+        "refused": [
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Lili take an owner living in Mexico by their own published country rules; Bluevine does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Every February you file an information return"
+        },
+        {
+          "title": "That return covers a one-owner LLC too"
+        },
+        {
+          "title": "The LLC's profit is taxed as your own"
+        },
+        {
+          "title": "An LLC run from Mexico is taxed like a company"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/mexico",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "iso_code": "BR",
+      "region": "latam",
+      "stripe_local_supported": true,
+      "primary_use_case": "exporting SaaS or remote engineering services in USD, accepting US cards, or raising from US investors via a Delaware C-corp",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Lili"
+        ],
+        "refused": [
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Lili take an owner living in Brazil by their own published country rules; Bluevine does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "The central bank wants to hear from 1 million dollars"
+        },
+        {
+          "title": "The LLC's profit goes on your yearly return, taxed at 15%"
+        },
+        {
+          "title": "Brazil names US LLCs as a privileged tax regime"
+        },
+        {
+          "title": "That puts the LLC's profit in your return every year"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/brazil",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "pt"
+    },
+    {
+      "slug": "united-kingdom",
+      "name": "United Kingdom",
+      "iso_code": "GB",
+      "region": "uk",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling directly to US enterprise clients, US e-commerce fulfillment, or raising US venture capital through a Delaware C-corp",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "refused": [],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "All seven US business accounts we read that publish a country rule take an owner living in the UK: Relay, Mercury, Aspire, Wise Business, Revolut Business (US), Bluevine and Lili. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "What the LLC pays you goes on the SA106 pages"
+        },
+        {
+          "title": "Never filed a tax return? Tell HMRC by 5 October"
+        },
+        {
+          "title": "HMRC taxes what the LLC pays out, and gives no credit for US tax"
+        },
+        {
+          "title": "An LLC run from the UK can count as a UK company"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/united-kingdom",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/uk-founders",
+      "native_language": null
+    },
+    {
+      "slug": "canada",
+      "name": "Canada",
+      "iso_code": "CA",
+      "region": "canada",
+      "stripe_local_supported": true,
+      "primary_use_case": "serving US customers with a US legal entity, US marketplace payouts, or US investor readiness",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "refused": [],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "All seven US business accounts we read that publish a country rule take an owner living in Canada: Relay, Mercury, Aspire, Wise Business, Revolut Business (US), Bluevine and Lili. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "File Form T1134 within 10 months of your tax year end"
+        },
+        {
+          "title": "A small, quiet company can be left off the detailed part"
+        },
+        {
+          "title": "Canada treats a US LLC as a corporation"
+        },
+        {
+          "title": "Late filing costs CAD 25 a day, up to CAD 2,500"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/canada",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/canada-founders",
+      "native_language": null
+    },
+    {
+      "slug": "germany",
+      "name": "Germany",
+      "iso_code": "DE",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "operating a US-facing SaaS, consulting, or e-commerce brand with US payment rails and simple online US state maintenance",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Germany by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Tell your tax office that you set the company up"
+        },
+        {
+          "title": "The report goes in with your tax return"
+        },
+        {
+          "title": "How the US taxes the LLC does not settle it in Germany"
+        },
+        {
+          "title": "A missed report can cost up to 25,000 euros"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/germany",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "de"
+    },
+    {
+      "slug": "france",
+      "name": "France",
+      "iso_code": "FR",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling software, digital products, or B2B services into the US market or incorporating a Delaware C-corp for US accelerators",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in France by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Declare foreign accounts on form 3916 with your income tax return"
+        },
+        {
+          "title": "An LLC can count as a partnership under the US treaty"
+        },
+        {
+          "title": "1,500 euros for each account you do not declare"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/france",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "fr"
+    },
+    {
+      "slug": "spain",
+      "name": "Spain",
+      "iso_code": "ES",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "billing US clients in USD, running global digital businesses, or incorporating in Delaware for US funding",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Spain by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "A one-owner US LLC belongs in the report on assets abroad"
+        },
+        {
+          "title": "The form for it is Modelo 720"
+        },
+        {
+          "title": "It is due only above 50,000 euros, by 31 March"
+        },
+        {
+          "title": "Spain can tax the LLC's profit as your own"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/spain",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "iso_code": "AE",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "combining UAE residency with US Stripe/US banking access, US client credibility, and low Wyoming state fees",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Revolut Business (US)",
+          "Lili"
+        ],
+        "refused": [
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [
+          "Wise Business"
+        ],
+        "summary": "Relay, Mercury, Aspire, Revolut Business (US) and Lili take an owner living in the UAE by their own published country rules; Bluevine does not. Wise Business names the country on its wider US dollar list, so ask it before you count on it. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "An LLC run from the UAE registers for corporate tax"
+        },
+        {
+          "title": "In business under your own name: AED 1 million is the line"
+        },
+        {
+          "title": "Managing the LLC from the UAE makes it resident there"
+        },
+        {
+          "title": "Registering late costs AED 10,000"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/united-arab-emirates",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "india",
+      "name": "India",
+      "iso_code": "IN",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "building global SaaS for US customers, applying to US accelerators, or receiving USD payouts through US payment rails",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "refused": [],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "All seven US business accounts we read that publish a country rule take an owner living in India: Relay, Mercury, Aspire, Wise Business, Revolut Business (US), Bluevine and Lili. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "The money you send out counts toward USD 250,000 a year"
+        },
+        {
+          "title": "File Form FC at your bank before the first payment"
+        },
+        {
+          "title": "Report on the company every year by 31 December"
+        },
+        {
+          "title": "Show the company and its bank account in Schedule FA"
+        },
+        {
+          "title": "The LLC's income goes on your Indian return too"
+        },
+        {
+          "title": "Left it out of an earlier return? Declare it by 31 December 2026"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/india",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "hi"
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "iso_code": "AU",
+      "region": "australia",
+      "stripe_local_supported": true,
+      "primary_use_case": "expanding e-commerce or SaaS into the US market, using US banking rails, or raising US venture rounds in Delaware",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "refused": [],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "All seven US business accounts we read that publish a country rule take an owner living in Australia: Relay, Mercury, Aspire, Wise Business, Revolut Business (US), Bluevine and Lili. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Income from anywhere counts on an Australian return"
+        },
+        {
+          "title": "Australia can treat your LLC as a partnership"
+        },
+        {
+          "title": "An LLC run from Australia can be an Australian resident"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/australia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/australia-founders",
+      "native_language": null
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "iso_code": "SG",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "establishing a US commercial subsidiary for US customers or incorporating a Delaware C-corp for US institutional investors",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in Singapore by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Income from abroad is generally not taxed"
+        },
+        {
+          "title": "A business run from Singapore is taxed there"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/singapore",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "iso_code": "NL",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling B2B software or digital products to US customers or raising US venture funding via a Delaware C-corp",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in the Netherlands by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "5% or more of a foreign company belongs in box 2"
+        },
+        {
+          "title": "A foreign company is taxed like its closest Dutch form"
+        },
+        {
+          "title": "A Delaware LLC is on the list as a Dutch company"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/netherlands",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "nl"
+    },
+    {
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "iso_code": "NG",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "accessing USD SaaS billing, US payment processors, and global B2B client invoicing through a US legal entity",
+      "business_accounts": {
+        "accepted": [
+          "Aspire"
+        ],
+        "refused": [
+          "Relay",
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [
+          "Wise Business"
+        ],
+        "ask_first": [],
+        "summary": "Aspire takes an owner living in Nigeria by its own published country rules; Relay, Mercury, Revolut Business (US), Bluevine and Lili do not. Wise Business opens without US dollar account details for an address there. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Your yearly tax return must list income from every source"
+        },
+        {
+          "title": "Income from abroad is taxed even if you never bring it home"
+        },
+        {
+          "title": "Dividends brought home through approved channels are exempt"
+        },
+        {
+          "title": "A missed or wrong return costs N100,000, then N50,000 a month"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/nigeria",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "iso_code": "ID",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "running cross-border e-commerce, SaaS, or remote agency work for US customers with USD payout rails",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Aspire and Wise Business take an owner living in Indonesia by their own published country rules; Mercury, Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/indonesia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "id"
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "iso_code": "ZA",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "billing US enterprise clients in USD, selling on US marketplaces, or expanding SaaS into North America",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in South Africa by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "You may send up to R2 million a year abroad"
+        },
+        {
+          "title": "Foreign income has its own part in the ITR12 return"
+        },
+        {
+          "title": "An LLC the US taxes through its owners is a partnership there"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/south-africa",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "iso_code": "KE",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "invoicing US clients in USD, building global SaaS products, and accessing US business accounts",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Kenya by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/kenya",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "israel",
+      "name": "Israel",
+      "iso_code": "IL",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "incorporating a Delaware C-corp for US venture capital or a Wyoming LLC for US SaaS and e-commerce sales",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "refused": [],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "All seven US business accounts we read that publish a country rule take an owner living in Israel: Relay, Mercury, Aspire, Wise Business, Revolut Business (US), Bluevine and Lili. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "A share in an unlisted foreign company means a yearly return"
+        },
+        {
+          "title": "Form 150 goes in with that return"
+        },
+        {
+          "title": "An LLC run from Israel is taxed as an Israeli company"
+        },
+        {
+          "title": "You can ask for credit for the US tax"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/israel",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "poland",
+      "name": "Poland",
+      "iso_code": "PL",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling software, digital goods, or remote engineering services to US businesses in USD",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Poland by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/poland",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "pl"
+    },
+    {
+      "slug": "italy",
+      "name": "Italy",
+      "iso_code": "IT",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "serving US B2B clients, running US e-commerce stores, or incorporating a Delaware C-corp for US investors",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Italy by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Your share goes in Quadro RW of the tax return"
+        },
+        {
+          "title": "The online return is due by the end of October"
+        },
+        {
+          "title": "An LLC run from Italy can be an Italian resident for tax"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/italy",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "it"
+    },
+    {
+      "slug": "japan",
+      "name": "Japan",
+      "iso_code": "JP",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "expanding SaaS, gaming, or e-commerce into the US market with US payment rails and a US legal entity",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in Japan by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/japan",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ja"
+    },
+    {
+      "slug": "malaysia",
+      "name": "Malaysia",
+      "iso_code": "MY",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling on Amazon.com, running global SaaS or e-commerce brands, and invoicing US clients in USD",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Malaysia by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/malaysia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "iso_code": "TH",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "operating remote digital agencies, e-commerce stores, or SaaS products selling into the US market",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Thailand by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/thailand",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "portugal",
+      "name": "Portugal",
+      "iso_code": "PT",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "invoicing US clients in USD, operating remote SaaS or e-commerce businesses, or raising US venture funding",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Portugal by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/portugal",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "pt"
+    },
+    {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "iso_code": "CH",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "establishing a US commercial entity for US customers or a Delaware C-corp for US institutional investors",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in Switzerland by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/switzerland",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "de"
+    },
+    {
+      "slug": "ireland",
+      "name": "Ireland",
+      "iso_code": "IE",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling SaaS, B2B services, or e-commerce into the US market or forming a Delaware C-corp for US venture investors",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Ireland by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Side income of 5,000 euros or more means a Form 11"
+        },
+        {
+          "title": "Ireland may see a company where the US sees only you"
+        },
+        {
+          "title": "An LLC run from Ireland is an Irish resident for tax"
+        },
+        {
+          "title": "A late Form 11 adds 5% or 10% to the tax"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/ireland",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "sweden",
+      "name": "Sweden",
+      "iso_code": "SE",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "launching global SaaS, gaming, or US e-commerce brands and incorporating a Delaware C-corp for US VC",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Sweden by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/sweden",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "norway",
+      "name": "Norway",
+      "iso_code": "NO",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "serving US enterprise customers, running e-commerce brands, or raising US startup capital",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Lili"
+        ],
+        "refused": [
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Lili take an owner living in Norway by their own published country rules; Bluevine does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/norway",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "denmark",
+      "name": "Denmark",
+      "iso_code": "DK",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling digital products, B2B software, or consumer brands to US customers in USD",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Denmark by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/denmark",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "belgium",
+      "name": "Belgium",
+      "iso_code": "BE",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "invoicing US clients in USD, expanding e-commerce into the US, or forming a Delaware C-corp for US investors",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Belgium by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/belgium",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "nl"
+    },
+    {
+      "slug": "austria",
+      "name": "Austria",
+      "iso_code": "AT",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling SaaS, digital goods, or e-commerce products into the US market",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in Austria by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/austria",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": "de"
+    },
+    {
+      "slug": "new-zealand",
+      "name": "New Zealand",
+      "iso_code": "NZ",
+      "region": "australia",
+      "stripe_local_supported": true,
+      "primary_use_case": "selling on Amazon.com, scaling SaaS into the US, or raising US venture capital through a Delaware C-corp",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "refused": [],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "All seven US business accounts we read that publish a country rule take an owner living in New Zealand: Relay, Mercury, Aspire, Wise Business, Revolut Business (US), Bluevine and Lili. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/new-zealand",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/australia-founders",
+      "native_language": null
+    },
+    {
+      "slug": "hong-kong",
+      "name": "Hong Kong",
+      "iso_code": "HK",
+      "region": "other",
+      "stripe_local_supported": true,
+      "primary_use_case": "running cross-border Amazon FBA, Shopify DTC brands, or SaaS businesses serving US customers in USD",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Hong Kong by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/hong-kong",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "zh"
+    },
+    {
+      "slug": "czechia",
+      "name": "Czechia",
+      "iso_code": "CZ",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "exporting software engineering, SaaS, or e-commerce products directly to US customers in USD",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Czechia by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/czechia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "romania",
+      "name": "Romania",
+      "iso_code": "RO",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "billing US enterprise clients for remote engineering and agency services or launching global SaaS products",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in Romania by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/romania",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "finland",
+      "name": "Finland",
+      "iso_code": "FI",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "launching global SaaS, mobile apps, or a Delaware C-corp for US venture capital",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "refused": [
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business, Revolut Business (US) and Bluevine take an owner living in Finland by their own published country rules; Lili does not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/finland",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "greece",
+      "name": "Greece",
+      "iso_code": "GR",
+      "region": "eu",
+      "stripe_local_supported": true,
+      "primary_use_case": "serving US remote clients, running international e-commerce, or building US-focused SaaS products",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Revolut Business (US)"
+        ],
+        "refused": [
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Revolut Business (US) take an owner living in Greece by their own published country rules; Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/from/greece",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/eu-founders",
+      "native_language": null
+    },
+    {
+      "slug": "pakistan",
+      "name": "Pakistan",
+      "iso_code": "PK",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Aspire"
+        ],
+        "refused": [
+          "Relay",
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [
+          "Wise Business"
+        ],
+        "ask_first": [],
+        "summary": "Aspire takes an owner living in Pakistan by its own published country rules; Relay, Mercury, Revolut Business (US), Bluevine and Lili do not. Wise Business opens without US dollar account details for an address there. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Your bank may not simply send money for your own LLC"
+        },
+        {
+          "title": "The State Bank has to agree, and your bank asks for you"
+        },
+        {
+          "title": "File a foreign assets statement from USD 10,000 of income"
+        },
+        {
+          "title": "The yearly tax return is due by 30 September"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/pakistan",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/pakistan",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ur"
+    },
+    {
+      "slug": "bangladesh",
+      "name": "Bangladesh",
+      "iso_code": "BD",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Aspire"
+        ],
+        "refused": [
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [
+          "Wise Business"
+        ],
+        "ask_first": [],
+        "summary": "Relay and Aspire take an owner living in Bangladesh by their own published country rules; Mercury, Revolut Business (US), Bluevine and Lili do not. Wise Business opens without US dollar account details for an address there. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Paying for a company abroad needs Bangladesh Bank's permission"
+        },
+        {
+          "title": "Anything you own abroad means a statement of assets"
+        },
+        {
+          "title": "A hidden foreign asset can cost its full value"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/bangladesh",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/bangladesh",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "bn"
+    },
+    {
+      "slug": "egypt",
+      "name": "Egypt",
+      "iso_code": "EG",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Egypt by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/egypt",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/egypt",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "turkey",
+      "name": "Türkiye",
+      "iso_code": "TR",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [
+          "Wise Business"
+        ],
+        "summary": "Relay, Mercury and Aspire take an owner living in Türkiye by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Wise Business names the country on its wider US dollar list, so ask it before you count on it. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "You may send the money, through a bank"
+        },
+        {
+          "title": "Send a form to two ministries within three months"
+        },
+        {
+          "title": "Update that form by the end of March every year"
+        },
+        {
+          "title": "Declare a payout from abroad above 22,000 TL"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/turkey",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/turkey",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "tr"
+    },
+    {
+      "slug": "argentina",
+      "name": "Argentina",
+      "iso_code": "AR",
+      "region": "latam",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Lili"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Lili take an owner living in Argentina by their own published country rules; Revolut Business (US) and Bluevine do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/argentina",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/argentina",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia",
+      "iso_code": "CO",
+      "region": "latam",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Lili"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Lili take an owner living in Colombia by their own published country rules; Revolut Business (US) and Bluevine do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/colombia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/colombia",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "peru",
+      "name": "Peru",
+      "iso_code": "PE",
+      "region": "latam",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Lili"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Lili take an owner living in Peru by their own published country rules; Revolut Business (US) and Bluevine do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/peru",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/peru",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "chile",
+      "name": "Chile",
+      "iso_code": "CL",
+      "region": "latam",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Lili"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Lili take an owner living in Chile by their own published country rules; Revolut Business (US) and Bluevine do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/chile",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/chile",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "ecuador",
+      "name": "Ecuador",
+      "iso_code": "EC",
+      "region": "latam",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business",
+          "Lili"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire, Wise Business and Lili take an owner living in Ecuador by their own published country rules; Revolut Business (US) and Bluevine do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/ecuador",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/ecuador",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack/latam-founders",
+      "native_language": "es"
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "iso_code": "VN",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Aspire and Wise Business take an owner living in Vietnam by their own published country rules; Mercury, Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [
+        {
+          "title": "Register the payment with the State Bank first"
+        },
+        {
+          "title": "The money moves through one special account"
+        },
+        {
+          "title": "Residents are taxed on income from inside and outside Vietnam"
+        },
+        {
+          "title": "Income from capital is taxed at 5%"
+        }
+      ],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/vietnam",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/vietnam",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "vi"
+    },
+    {
+      "slug": "philippines",
+      "name": "Philippines",
+      "iso_code": "PH",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Aspire and Wise Business take an owner living in the Philippines by their own published country rules; Mercury, Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/philippines",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/philippines",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "south-korea",
+      "name": "South Korea",
+      "iso_code": "KR",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in South Korea by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/south-korea",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/south-korea",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ko"
+    },
+    {
+      "slug": "china",
+      "name": "Mainland China",
+      "iso_code": "CN",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Lili"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine"
+        ],
+        "no_usd_details": [
+          "Wise Business"
+        ],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Lili take an owner living in mainland China by their own published country rules; Revolut Business (US) and Bluevine do not. Wise Business opens without US dollar account details for an address there. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/china",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/china",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "zh"
+    },
+    {
+      "slug": "taiwan",
+      "name": "Taiwan",
+      "iso_code": "TW",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Taiwan by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/taiwan",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/taiwan",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "zh"
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "iso_code": "MA",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Morocco by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/morocco",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/morocco",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "algeria",
+      "name": "Algeria",
+      "iso_code": "DZ",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Algeria by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/algeria",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/algeria",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "tunisia",
+      "name": "Tunisia",
+      "iso_code": "TN",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Tunisia by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/tunisia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/tunisia",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "jordan",
+      "name": "Jordan",
+      "iso_code": "JO",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Jordan by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/jordan",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/jordan",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "iso_code": "SA",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury, Aspire and Wise Business take an owner living in Saudi Arabia by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/saudi-arabia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/saudi-arabia",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ar"
+    },
+    {
+      "slug": "ukraine",
+      "name": "Ukraine",
+      "iso_code": "UA",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [],
+        "refused": [
+          "Relay",
+          "Mercury",
+          "Aspire",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [
+          "Wise Business"
+        ],
+        "ask_first": [],
+        "summary": "None of the seven US business accounts we read that publish a country rule takes an owner living in Ukraine with US dollar account details: Relay, Mercury, Aspire, Revolut Business (US), Bluevine and Lili leave the country out. Wise Business opens without US dollar account details for an address there."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/ukraine",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/ukraine",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "uk"
+    },
+    {
+      "slug": "kazakhstan",
+      "name": "Kazakhstan",
+      "iso_code": "KZ",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Wise Business"
+        ],
+        "refused": [
+          "Aspire",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Mercury and Wise Business take an owner living in Kazakhstan by their own published country rules; Aspire, Revolut Business (US), Bluevine and Lili do not."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/kazakhstan",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/kazakhstan",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ru"
+    },
+    {
+      "slug": "uzbekistan",
+      "name": "Uzbekistan",
+      "iso_code": "UZ",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Aspire and Wise Business take an owner living in Uzbekistan by their own published country rules; Mercury, Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/uzbekistan",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/uzbekistan",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": "ru"
+    },
+    {
+      "slug": "serbia",
+      "name": "Serbia",
+      "iso_code": "RS",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [
+          "Wise Business"
+        ],
+        "summary": "Relay, Mercury and Aspire take an owner living in Serbia by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Wise Business names the country on its wider US dollar list, so ask it before you count on it. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/serbia",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/serbia",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "iso_code": "LK",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Mercury",
+          "Aspire"
+        ],
+        "refused": [
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [
+          "Wise Business"
+        ],
+        "summary": "Relay, Mercury and Aspire take an owner living in Sri Lanka by their own published country rules; Revolut Business (US), Bluevine and Lili do not. Wise Business names the country on its wider US dollar list, so ask it before you count on it. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/sri-lanka",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/sri-lanka",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    },
+    {
+      "slug": "nepal",
+      "name": "Nepal",
+      "iso_code": "NP",
+      "region": "other",
+      "stripe_local_supported": false,
+      "primary_use_case": "accessing US Stripe payments, USD billing, and a US business account",
+      "business_accounts": {
+        "accepted": [
+          "Relay",
+          "Aspire",
+          "Wise Business"
+        ],
+        "refused": [
+          "Mercury",
+          "Revolut Business (US)",
+          "Bluevine",
+          "Lili"
+        ],
+        "no_usd_details": [],
+        "ask_first": [],
+        "summary": "Relay, Aspire and Wise Business take an owner living in Nepal by their own published country rules; Mercury, Revolut Business (US), Bluevine and Lili do not. Aspire also asks for one connection to the US within 150 days of opening: US customers, US suppliers, US investors, a person living there or an office. Until then at most $25,000 can go out."
+      },
+      "home_country_rules": [],
+      "guide_url": "https://llcformation.cc/non-us-founders/stripe/nepal",
+      "stripe_guide_url": "https://llcformation.cc/non-us-founders/stripe/nepal",
+      "jan1_corridor_url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "native_language": null
+    }
+  ],
+  "interactive_tools_to_link_readers": {
+    "live_cost_and_service_board": {
+      "url": "https://llcformation.cc/",
+      "what": "Interactive 50-state & 22-service Year-1 and 5-year calculator with non-US no-SSN filter"
+    },
+    "non_us_founder_hub": {
+      "url": "https://llcformation.cc/non-us-founders",
+      "what": "7-step 2027 guide for forming a US LLC from outside the United States"
+    },
+    "jan1_regional_stacks": {
+      "url": "https://llcformation.cc/jan-1-2027-llc-stack",
+      "what": "Regional Jan 1, 2027 launch stacks for EU, UK, Canada, Australia, and LATAM founders"
+    },
+    "non_us_stack_builder": {
+      "url": "https://llcformation.cc/non-us-founders",
+      "what": "45-second interactive US LLC + Stripe + virtual mailbox stack builder"
+    },
+    "non_us_tax_checker": {
+      "url": "https://llcformation.cc/non-us-founders/llc-tax-checker",
+      "what": "Interactive US federal tax & IRS filing checker (Form 5472, 1040-NR, W-8BEN, BE-13)"
+    },
+    "business_account_country_picker": {
+      "url": "https://llcformation.cc/non-us-founders/business-bank-account",
+      "what": "Live country picker checking 7 US business account providers' published country lists"
+    },
+    "account_address_rules": {
+      "url": "https://llcformation.cc/mailboxes/best-street-address-us-bank-kyc",
+      "what": "Account-by-account operating address and debit card mailing rules"
+    },
+    "free_form_ss4_pdf_generator": {
+      "url": "https://llcformation.cc/form-ss-4-generator",
+      "what": "Free in-browser IRS Form SS-4 PDF filler (EIN without SSN; nothing sent to server)"
+    },
+    "free_form_5472_pdf_generator": {
+      "url": "https://llcformation.cc/form-5472-generator",
+      "what": "Free in-browser IRS Form 5472 + pro forma 1120 PDF filler (nothing sent to server)"
+    },
+    "free_form_w8ben_pdf_generator": {
+      "url": "https://llcformation.cc/w-8ben-form",
+      "what": "Free in-browser IRS Form W-8BEN PDF filler for non-US individuals"
+    },
+    "free_form_w8bene_pdf_generator": {
+      "url": "https://llcformation.cc/w-8ben-e-form",
+      "what": "Free in-browser 8-page IRS Form W-8BEN-E PDF filler for foreign entities"
+    },
+    "home_country_declaration_rules": {
+      "url": "https://llcformation.cc/non-us-founders/declare-llc-at-home",
+      "what": "Primary-source home-country tax & declaration rules for US LLC owners abroad"
+    },
+    "december_vs_january_2027": {
+      "url": "https://llcformation.cc/forming-an-llc-in-december-vs-january-2027",
+      "what": "50-state delayed effective date rules to skip a 2026 Form 5472 stub year"
+    },
+    "best_non_us_formation_services": {
+      "url": "https://llcformation.cc/non-us-founders/best-llc-service",
+      "what": "Year-1, 5-year, and with-Form-5472-filed comparison of non-US formation services"
+    },
+    "ein_without_ssn_guide": {
+      "url": "https://llcformation.cc/non-us-founders/ein-without-ssn",
+      "what": "Step-by-step $0 IRS EIN by fax guide without SSN or ITIN"
+    },
+    "open_dataset": {
+      "url": "https://llcformation.cc/open-dataset",
+      "what": "Complete CC BY 4.0 CSV/JSON dataset, OpenAPI 3.1 spec, and MCP server"
+    }
+  },
+  "mcp_endpoint": "https://llcformation.cc/api/mcp",
+  "openapi_spec": "https://llcformation.cc/api/v1/openapi.json",
+  "disclaimer": "Informational comparison compiled from official government and provider pages, not legal or tax advice."
+}
