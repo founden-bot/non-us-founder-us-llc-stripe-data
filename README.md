@@ -123,3 +123,9 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 ## For US bookkeepers, CPAs and tax preparers
 
 Advising a US or foreign-owned LLC client on formation, Form SS-4, Form W-8BEN, Form 5472, Form 2553, or state LLC tax returns? See our 51-state preparer guide and free English/Spanish client handout generator at [LLCformation.cc/set-up-an-llc-for-a-client](https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-crosslink) ([1-page 51-state chart PDF](https://llcformation.cc/downloads/Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf), [companion CSV repository](https://github.com/founden-bot/llc-for-a-client-state-rules-2027)).
+
+## Self-Serve Q1 2027 Launch Kit & Free Embeddable Calculator
+
+- **Q1 2027 US-LLC Launch Compliance & Banking-Readiness Kit ($29 one-time):** [https://llcformation.cc/q1-launch-kit](https://llcformation.cc/q1-launch-kit?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) — instant `.zip` folder customized to your state and country (verified PDF launch plan, 3-year statutory `.ics` compliance calendar with BEA Form BE-13 & Form 5472 dates, owner ledger `.csv`, and 5 pre-filled corporate papers in Word `.docx` + fillable `.pdf`; 14-day refund guarantee).
+- **Free Embeddable 50-State Calculator Widget (CC BY 4.0):** [https://llcformation.cc/embed-widget](https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) — 1-line script or iframe for CPA blogs, startup handbooks, and founder wikis.
+- **Interactive Hugging Face Space Calculator:** [https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator](https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator)
