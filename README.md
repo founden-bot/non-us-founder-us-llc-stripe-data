@@ -1,5 +1,10 @@
 # Non-US Founder US LLC, Stripe, US Banking & Form 5472 Open Dataset (2027)
 
+## Questions answered with dated figures (December 27, 2026)
+
+- [EIN for a US LLC without an SSN since December 2026](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/ein-without-ssn-december-2026)
+- [Does a foreign-owned US LLC have to file a BE-13 in 2027?](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/be-13-us-llc-2027)
+
 ## December 25, 2026 Verified Tools & IRS / FinCEN Updates
 
 - **[Jan 1, 2027 Non-US Founder Regional Stacks (EU, UK, Canada, Australia, LATAM)](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=non-us-2027):** Verified Wyoming vs Delaware vs New Mexico 2027 fees, HMRC/CRA/ATO/EU CFC hybrid warnings, US business account country rules, USPS Form 1583 virtual mailboxes, and Form 5472 filers. Zero-auth JSON API: [`/api/v1/non-us-founders`](https://llcformation.cc/api/v1/non-us-founders) · [29-Country Matrix (GitHub Pages)](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/jan-1-2027-eu-uk-ca-au-latam-us-llc-matrix.html) · [Raw JSON](./data/non-us-founders-jan-2027-matrix.json).
