@@ -4,6 +4,8 @@
 
 - [EIN for a US LLC without an SSN since December 2026](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/ein-without-ssn-december-2026)
 - [Does a foreign-owned US LLC have to file a BE-13 in 2027?](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/be-13-us-llc-2027)
+- [Who files Form 5472 for a foreign-owned US LLC: 23 services, their prices and who pays for a mistake](https://github.com/founden-bot/form-5472-filing-services-2027)
+- [What it costs to file late Form 5472 for past years: one missed year and three](https://github.com/founden-bot/form-5472-filing-services-2027/releases/tag/late-form-5472-2027)
 
 ## December 25, 2026 Verified Tools & IRS / FinCEN Updates
 
