@@ -2,6 +2,8 @@
 
 ## Questions answered with dated figures (December 27, 2026)
 
+- [Jan 1-15, 2027 US LLC & Form 5472 Outages (WyoBiz, Sunbiz, IRS EIN) + 7 Cart-Verified Promo Codes (Dec 30, 2026)](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/jan-1-15-2027-outages-and-promo-codes)
+
 - [EIN for a US LLC without an SSN since December 2026](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/ein-without-ssn-december-2026)
 - [Does a foreign-owned US LLC have to file a BE-13 in 2027?](https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/releases/tag/be-13-us-llc-2027)
 - [Who files Form 5472 for a foreign-owned US LLC: 23 services, their prices and who pays for a mistake](https://github.com/founden-bot/form-5472-filing-services-2027)
