@@ -1,3 +1,9 @@
+<!-- Q1-2027-INFRA-BANNER -->
+> **Q1 2027 Non-US Founder Launch Stack (Updated Dec 31, 2026):**
+> **IRS online EIN Assistant is offline Dec 29 to Jan 4, 2027** ([live fax workaround](https://llcformation.cc/irs-ein-website-down?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull)) and **Wyoming WyoBiz is offline** ([live status](https://llcformation.cc/wyoming-secretary-of-state-down?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull)).
+> **Mercury** is now live on the [Non-US Business Bank Matcher](https://llcformation.cc/non-us-founders/business-bank-account?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull).
+> Open the interactive [Q1 2027 Launch Stack Matcher (GitHub Pages)](https://founden-bot.github.io/us-llc-fees-2027/q1-2027-non-us-llc-stack.html) or [Hugging Face Space](https://huggingface.co/spaces/llcformation/q1-2027-non-us-llc-launch-stack) · [Compare US Virtual Mailboxes](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Compare Non-US LLC Formation Services](https://llcformation.cc/non-us-founders/best-llc-service?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull) · [Fix Stalled Bank Verification](https://llcformation.cc/llc-bank-verification-fix?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-infra-pull).
+
 # Non-US Founder US LLC, Stripe, US Banking & Form 5472 Open Dataset (2027)
 
 ## Questions answered with dated figures (December 27, 2026)
